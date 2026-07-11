@@ -1,0 +1,198 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vectors — 3U Maths</title>
+<style>
+:root{--bg:#0f1420;--card:#161d2e;--ink:#e8eef7;--mut:#95a3ba;--accent:#31c48d;--line:#26314a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"SF Pro Text","Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 80px}
+header.site{border-bottom:1px solid var(--line)}
+.hero{max-width:900px;margin:0 auto;padding:40px 20px 28px}
+.hero h1{font-size:40px;margin:0 0 6px;letter-spacing:-.5px}
+.hero p{color:var(--mut);margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:24px}
+.tcard{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;transition:.15s}
+.tcard:hover{border-color:var(--accent);transform:translateY(-2px);text-decoration:none}
+.tcard h3{margin:0 0 6px;font-size:22px;color:var(--ink)}
+.tcard .n{color:var(--mut);font-size:14px}
+.back{display:inline-block;margin-bottom:18px;color:var(--mut)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:16px 0}
+.q .head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.q .num{font-weight:700;font-size:18px}
+.badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:.5px}
+.badge.marks{background:rgba(49,196,141,.15);color:#7fe3bb;border:1px solid rgba(49,196,141,.35)}
+.badge.easy{background:rgba(46,204,113,.14);color:#7ee6a8;border:1px solid rgba(46,204,113,.4)}
+.badge.medium{background:rgba(224,167,46,.14);color:#f0cd84;border:1px solid rgba(224,167,46,.4)}
+.badge.hard{background:rgba(229,83,60,.14);color:#f0937f;border:1px solid rgba(229,83,60,.4)}
+.qbody{white-space:pre-wrap}
+details{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+summary{cursor:pointer;color:var(--accent);font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"\25B8  ";color:var(--accent)}
+details[open] summary::before{content:"\25BE  "}
+.solution{white-space:pre-wrap;margin-top:12px;color:#dbe4f2}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px;padding:24px 20px;text-align:center}
+.note{color:var(--mut);font-size:13px;margin-top:26px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  svg: { fontCache: 'global' }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+</head><body><div class="wrap"><a class="back" href="index.html">&larr; All topics</a>
+<h1>Vectors</h1><p style="color:var(--mut)">50 questions with worked solutions</p>
+<div class="q"><div class="head"><span class="num">Question 1</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">The point $A$ has coordinates $(3,4)$. Write the position vector $\overrightarrow{OA}$ in the form $x\vec{i}+y\vec{j}$, and find its magnitude $|\overrightarrow{OA}|$.</div>
+<details><summary>Show solution</summary><div class="solution">In component form, $\overrightarrow{OA}=3\vec{i}+4\vec{j}$.\n\nThe magnitude is\n$$|\overrightarrow{OA}|=\sqrt{3^2+4^2}=\sqrt{9+16}=\sqrt{25}=5.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 2</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">Let $\vec{a}=2\vec{i}+3\vec{j}$ and $\vec{b}=4\vec{i}-\vec{j}$. Find $\vec{a}+\vec{b}$ and $\vec{a}-\vec{b}$.</div>
+<details><summary>Show solution</summary><div class="solution">Add and subtract components:\n$$\vec{a}+\vec{b}=(2+4)\vec{i}+(3-1)\vec{j}=6\vec{i}+2\vec{j}.$$\n$$\vec{a}-\vec{b}=(2-4)\vec{i}+(3-(-1))\vec{j}=-2\vec{i}+4\vec{j}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 3</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">Given $\vec{a}=-2\vec{i}+5\vec{j}$, find $3\vec{a}$ and $|3\vec{a}|$.</div>
+<details><summary>Show solution</summary><div class="solution">Multiply each component by $3$:\n$$3\vec{a}=-6\vec{i}+15\vec{j}.$$\nThen\n$$|3\vec{a}|=\sqrt{(-6)^2+15^2}=\sqrt{36+225}=\sqrt{261}=3\sqrt{29}.$$\n(Equivalently $|3\vec{a}|=3|\vec{a}|=3\sqrt{4+25}=3\sqrt{29}$.)</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 4</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">For the vector $\vec{v}=5\vec{i}-12\vec{j}$, find $|\vec{v}|$ and the unit vector $\hat{v}$ in the direction of $\vec{v}$.</div>
+<details><summary>Show solution</summary><div class="solution">Magnitude:\n$$|\vec{v}|=\sqrt{5^2+(-12)^2}=\sqrt{25+144}=\sqrt{169}=13.$$\nUnit vector:\n$$\hat{v}=\frac{\vec{v}}{|\vec{v}|}=\frac{1}{13}(5\vec{i}-12\vec{j})=\tfrac{5}{13}\vec{i}-\tfrac{12}{13}\vec{j}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 5</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">Find the unit vector in the direction of $\vec{u}=-8\vec{i}+6\vec{j}$.</div>
+<details><summary>Show solution</summary><div class="solution">First the magnitude:\n$$|\vec{u}|=\sqrt{(-8)^2+6^2}=\sqrt{64+36}=\sqrt{100}=10.$$\nHence\n$$\hat{u}=\frac{1}{10}(-8\vec{i}+6\vec{j})=-\tfrac{4}{5}\vec{i}+\tfrac{3}{5}\vec{j}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 6</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">The vector $\vec{a}=\vec{i}+\sqrt{3}\,\vec{j}$. Find its magnitude and the angle $\theta$ it makes with the positive $x$-axis.</div>
+<details><summary>Show solution</summary><div class="solution">Magnitude:\n$$|\vec{a}|=\sqrt{1^2+(\sqrt{3})^2}=\sqrt{1+3}=2.$$\nThe angle with the positive $x$-axis satisfies\n$$\tan\theta=\frac{\sqrt{3}}{1}=\sqrt{3}.$$\nSince both components are positive the vector is in the first quadrant, so\n$$\theta=60^\circ.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 7</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A vector $\vec{v}$ has magnitude $10$ and makes an angle of $30^\circ$ with the positive $x$-axis. Express $\vec{v}$ in component form.</div>
+<details><summary>Show solution</summary><div class="solution">Resolve into horizontal and vertical components:\n$$\vec{v}=|\vec{v}|\cos\theta\,\vec{i}+|\vec{v}|\sin\theta\,\vec{j}=10\cos30^\circ\,\vec{i}+10\sin30^\circ\,\vec{j}.$$\nUsing $\cos30^\circ=\tfrac{\sqrt{3}}{2}$ and $\sin30^\circ=\tfrac12$,\n$$\vec{v}=5\sqrt{3}\,\vec{i}+5\,\vec{j}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 8</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">The points $A(1,2)$ and $B(4,6)$ are given. Find the displacement vector $\overrightarrow{AB}$ and the distance $AB$.</div>
+<details><summary>Show solution</summary><div class="solution">$$\overrightarrow{AB}=\overrightarrow{OB}-\overrightarrow{OA}=(4-1)\vec{i}+(6-2)\vec{j}=3\vec{i}+4\vec{j}.$$\nDistance:\n$$AB=|\overrightarrow{AB}|=\sqrt{3^2+4^2}=\sqrt{25}=5.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 9</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">Points $A$ and $B$ have position vectors $\vec{a}=-\vec{i}+3\vec{j}$ and $\vec{b}=5\vec{i}+7\vec{j}$. Using position vectors, find the position vector of the midpoint $M$ of $AB$.</div>
+<details><summary>Show solution</summary><div class="solution">The midpoint has position vector\n$$\overrightarrow{OM}=\tfrac12(\vec{a}+\vec{b})=\tfrac12\big((-1+5)\vec{i}+(3+7)\vec{j}\big)=\tfrac12(4\vec{i}+10\vec{j})=2\vec{i}+5\vec{j}.$$\nSo $M=(2,5)$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 10</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Let $\vec{a}=2\vec{i}+\vec{j}$ and $\vec{b}=\vec{i}-3\vec{j}$. Find scalars $p$ and $q$ such that $p\vec{a}+q\vec{b}=4\vec{i}-5\vec{j}$.</div>
+<details><summary>Show solution</summary><div class="solution">Equate components:\n$$2p+q=4,\qquad p-3q=-5.$$\nFrom the first, $q=4-2p$. Substitute into the second:\n$$p-3(4-2p)=-5\ \Rightarrow\ p-12+6p=-5\ \Rightarrow\ 7p=7\ \Rightarrow\ p=1.$$\nThen $q=4-2(1)=2$.\n\nCheck: $1(2\vec{i}+\vec{j})+2(\vec{i}-3\vec{j})=4\vec{i}-5\vec{j}$. So $p=1,\ q=2$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 11</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the value of $k$ for which $\vec{a}=3\vec{i}+k\vec{j}$ is parallel to $\vec{b}=6\vec{i}-4\vec{j}$.</div>
+<details><summary>Show solution</summary><div class="solution">Two vectors are parallel when one is a scalar multiple of the other, i.e. their components are proportional:\n$$\frac{3}{6}=\frac{k}{-4}.$$\nSo $\tfrac12=\dfrac{k}{-4}$, giving $k=-2$.\n\n(Then $\vec{a}=3\vec{i}-2\vec{j}=\tfrac12\vec{b}$.)</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 12</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">Given that $(x+1)\vec{i}+3\vec{j}=5\vec{i}+(y-2)\vec{j}$, find $x$ and $y$.</div>
+<details><summary>Show solution</summary><div class="solution">Equal vectors have equal components:\n$$x+1=5\ \Rightarrow\ x=4,$$\n$$y-2=3\ \Rightarrow\ y=5.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 13</span><span class="badge marks">1 mark</span><span class="badge easy">easy</span></div>
+<div class="qbody">If $\vec{a}=3\vec{i}+2\vec{j}$ and $\vec{b}=\vec{i}-4\vec{j}$, evaluate the scalar (dot) product $\vec{a}\cdot\vec{b}$.</div>
+<details><summary>Show solution</summary><div class="solution">$$\vec{a}\cdot\vec{b}=(3)(1)+(2)(-4)=3-8=-5.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 14</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the angle between $\vec{a}=\vec{i}+2\vec{j}$ and $\vec{b}=3\vec{i}+\vec{j}$.</div>
+<details><summary>Show solution</summary><div class="solution">Use $\cos\theta=\dfrac{\vec{a}\cdot\vec{b}}{|\vec{a}|\,|\vec{b}|}$.\n$$\vec{a}\cdot\vec{b}=(1)(3)+(2)(1)=5,\quad |\vec{a}|=\sqrt{5},\quad |\vec{b}|=\sqrt{10}.$$\n$$\cos\theta=\frac{5}{\sqrt{5}\cdot\sqrt{10}}=\frac{5}{\sqrt{50}}=\frac{5}{5\sqrt{2}}=\frac{1}{\sqrt{2}}.$$\nHence $\theta=45^\circ$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 15</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the value of $\lambda$ for which $\vec{a}=2\vec{i}-3\vec{j}$ and $\vec{b}=\lambda\vec{i}+4\vec{j}$ are perpendicular.</div>
+<details><summary>Show solution</summary><div class="solution">Perpendicular vectors have zero dot product:\n$$\vec{a}\cdot\vec{b}=(2)(\lambda)+(-3)(4)=2\lambda-12=0.$$\nSo $2\lambda=12$, giving $\lambda=6$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 16</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A triangle has vertices $A(1,1)$, $B(4,2)$ and $C(2,5)$. Find the size of the angle at $A$, to the nearest degree.</div>
+<details><summary>Show solution</summary><div class="solution">The angle at $A$ is the angle between $\overrightarrow{AB}$ and $\overrightarrow{AC}$.\n$$\overrightarrow{AB}=3\vec{i}+\vec{j},\qquad \overrightarrow{AC}=\vec{i}+4\vec{j}.$$\n$$\overrightarrow{AB}\cdot\overrightarrow{AC}=(3)(1)+(1)(4)=7,\quad |\overrightarrow{AB}|=\sqrt{10},\quad |\overrightarrow{AC}|=\sqrt{17}.$$\n$$\cos A=\frac{7}{\sqrt{10}\sqrt{17}}=\frac{7}{\sqrt{170}}\approx0.5368.$$\nSo $A\approx58^\circ$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 17</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the scalar projection of $\vec{a}=4\vec{i}+3\vec{j}$ onto $\vec{b}=\vec{i}+2\vec{j}$.</div>
+<details><summary>Show solution</summary><div class="solution">The scalar projection of $\vec{a}$ onto $\vec{b}$ is $\dfrac{\vec{a}\cdot\vec{b}}{|\vec{b}|}$.\n$$\vec{a}\cdot\vec{b}=(4)(1)+(3)(2)=10,\qquad |\vec{b}|=\sqrt{1+4}=\sqrt{5}.$$\n$$\text{scalar projection}=\frac{10}{\sqrt{5}}=\frac{10\sqrt5}{5}=2\sqrt{5}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 18</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the vector projection of $\vec{a}=5\vec{i}+2\vec{j}$ onto $\vec{b}=3\vec{i}-\vec{j}$.</div>
+<details><summary>Show solution</summary><div class="solution">The vector projection is $\left(\dfrac{\vec{a}\cdot\vec{b}}{|\vec{b}|^2}\right)\vec{b}$.\n$$\vec{a}\cdot\vec{b}=(5)(3)+(2)(-1)=13,\qquad |\vec{b}|^2=3^2+(-1)^2=10.$$\n$$\text{proj}_{\vec{b}}\,\vec{a}=\frac{13}{10}(3\vec{i}-\vec{j})=\tfrac{39}{10}\vec{i}-\tfrac{13}{10}\vec{j}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 19</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Resolve $\vec{a}=6\vec{i}+2\vec{j}$ into a component parallel to $\vec{b}=\vec{i}+\vec{j}$ and a component perpendicular to $\vec{b}$.</div>
+<details><summary>Show solution</summary><div class="solution">Parallel component (vector projection onto $\vec{b}$):\n$$\vec{a}\cdot\vec{b}=6+2=8,\quad |\vec{b}|^2=2,\quad \vec{p}=\frac{8}{2}(\vec{i}+\vec{j})=4\vec{i}+4\vec{j}.$$\nPerpendicular component:\n$$\vec{q}=\vec{a}-\vec{p}=(6-4)\vec{i}+(2-4)\vec{j}=2\vec{i}-2\vec{j}.$$\nCheck: $\vec{q}\cdot\vec{b}=2-2=0$, confirming $\vec{q}\perp\vec{b}$. Thus $\vec{a}=(4\vec{i}+4\vec{j})+(2\vec{i}-2\vec{j})$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 20</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Show that $\vec{a}=2\vec{i}+3\vec{j}$ and $\vec{b}=6\vec{i}-4\vec{j}$ are perpendicular, and hence find the area of the rectangle with adjacent sides $\vec{a}$ and $\vec{b}$.</div>
+<details><summary>Show solution</summary><div class="solution">$$\vec{a}\cdot\vec{b}=(2)(6)+(3)(-4)=12-12=0,$$\nso $\vec{a}\perp\vec{b}$.\n\nSince the sides are perpendicular, the area of the rectangle is $|\vec{a}|\,|\vec{b}|$:\n$$|\vec{a}|=\sqrt{4+9}=\sqrt{13},\qquad |\vec{b}|=\sqrt{36+16}=\sqrt{52}=2\sqrt{13}.$$\n$$\text{Area}=\sqrt{13}\cdot 2\sqrt{13}=2\times13=26\ \text{square units}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 21</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">The points $A(1,2)$ and $B(7,5)$ are given. Find the position vector of the point $P$ that divides $AB$ internally in the ratio $2:1$.</div>
+<details><summary>Show solution</summary><div class="solution">For internal division in ratio $m:n$ (from $A$ to $B$),\n$$\overrightarrow{OP}=\frac{n\,\vec{a}+m\,\vec{b}}{m+n}.$$\nWith $m:n=2:1$, $\vec{a}=(1,2)$, $\vec{b}=(7,5)$:\n$$\overrightarrow{OP}=\frac{1(1,2)+2(7,5)}{3}=\frac{(1+14,\ 2+10)}{3}=\frac{(15,12)}{3}=(5,4).$$\nSo $P=(5,4)$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 22</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">The points $A(2,1)$ and $B(4,5)$ are given. Find the point $P$ that divides $AB$ externally in the ratio $3:1$.</div>
+<details><summary>Show solution</summary><div class="solution">For external division in ratio $m:n$,\n$$\overrightarrow{OP}=\frac{m\,\vec{b}-n\,\vec{a}}{m-n}.$$\nWith $m:n=3:1$, $\vec{a}=(2,1)$, $\vec{b}=(4,5)$:\n$$\overrightarrow{OP}=\frac{3(4,5)-1(2,1)}{3-1}=\frac{(12-2,\ 15-1)}{2}=\frac{(10,14)}{2}=(5,7).$$\nSo $P=(5,7)$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 23</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Points $A(-2,4)$ and $B(3,-1)$ are given. Find the coordinates of the point $P$ on $AB$ such that $AP:PB=3:2$.</div>
+<details><summary>Show solution</summary><div class="solution">Internal division in ratio $m:n=3:2$:\n$$\overrightarrow{OP}=\frac{n\,\vec{a}+m\,\vec{b}}{m+n}=\frac{2(-2,4)+3(3,-1)}{5}.$$\n$$=\frac{(-4+9,\ 8-3)}{5}=\frac{(5,5)}{5}=(1,1).$$\nSo $P=(1,1)$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 24</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">$ABCD$ is any quadrilateral. Let $P,Q,R,S$ be the midpoints of $AB,BC,CD,DA$ respectively. Use vectors to prove that $PQRS$ is a parallelogram.</div>
+<details><summary>Show solution</summary><div class="solution">Let $A,B,C,D$ have position vectors $\vec{a},\vec{b},\vec{c},\vec{d}$. The midpoints are\n$$\vec{p}=\tfrac12(\vec{a}+\vec{b}),\ \vec{q}=\tfrac12(\vec{b}+\vec{c}),\ \vec{r}=\tfrac12(\vec{c}+\vec{d}),\ \vec{s}=\tfrac12(\vec{d}+\vec{a}).$$\nThen\n$$\overrightarrow{PQ}=\vec{q}-\vec{p}=\tfrac12(\vec{c}-\vec{a}),$$\n$$\overrightarrow{SR}=\vec{r}-\vec{s}=\tfrac12(\vec{c}-\vec{a}).$$\nSince $\overrightarrow{PQ}=\overrightarrow{SR}$, sides $PQ$ and $SR$ are equal and parallel. A quadrilateral with one pair of opposite sides equal and parallel is a parallelogram. Hence $PQRS$ is a parallelogram. $\blacksquare$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 25</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Use vectors to prove that the diagonals of a parallelogram bisect each other.</div>
+<details><summary>Show solution</summary><div class="solution">Take one vertex as the origin $O$. Let the parallelogram be $OACB$ with $\overrightarrow{OA}=\vec{a}$ and $\overrightarrow{OB}=\vec{b}$. Because $OACB$ is a parallelogram, $\overrightarrow{OC}=\vec{a}+\vec{b}$.\n\nThe diagonals are $OC$ and $AB$.\nMidpoint of $OC$: $\ \tfrac12(\vec{a}+\vec{b})$.\nMidpoint of $AB$: $\ \tfrac12(\vec{a}+\vec{b})$.\n\nThe two midpoints coincide, so the diagonals meet at their common midpoint; that is, they bisect each other. $\blacksquare$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 26</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">The vertices of triangle $ABC$ have position vectors $\vec{a},\vec{b},\vec{c}$. The point $M$ is the midpoint of $BC$. Prove that the point $G$ with position vector $\tfrac13(\vec{a}+\vec{b}+\vec{c})$ lies on the median $AM$ and divides it in the ratio $2:1$.</div>
+<details><summary>Show solution</summary><div class="solution">The midpoint of $BC$ is $\vec{m}=\tfrac12(\vec{b}+\vec{c})$.\n\nConsider the point dividing $AM$ internally in the ratio $2:1$ (from $A$):\n$$\vec{a}+\tfrac23(\vec{m}-\vec{a})=\tfrac13\vec{a}+\tfrac23\vec{m}=\tfrac13\vec{a}+\tfrac23\cdot\tfrac12(\vec{b}+\vec{c}).$$\n$$=\tfrac13\vec{a}+\tfrac13(\vec{b}+\vec{c})=\tfrac13(\vec{a}+\vec{b}+\vec{c})=\vec{g}.$$\nThus $G$ lies on $AM$ and $AG:GM=2:1$. By symmetry the same point lies on all three medians, so $G$ is the centroid. $\blacksquare$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 27</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">The points $A$ and $B$ are the ends of a diameter of a circle with centre $O$, and $P$ is any other point on the circle. Use vectors to prove that $\angle APB=90^\circ$ (the angle in a semicircle is a right angle).</div>
+<details><summary>Show solution</summary><div class="solution">Take the centre $O$ as origin and let the circle have radius $r$. Let $\overrightarrow{OA}=\vec{a}$, so $\overrightarrow{OB}=-\vec{a}$ (since $AB$ is a diameter). Let $\overrightarrow{OP}=\vec{p}$ with $|\vec{p}|=|\vec{a}|=r$.\n\nThen\n$$\overrightarrow{PA}=\vec{a}-\vec{p},\qquad \overrightarrow{PB}=-\vec{a}-\vec{p}.$$\n$$\overrightarrow{PA}\cdot\overrightarrow{PB}=(\vec{a}-\vec{p})\cdot(-\vec{a}-\vec{p})=-\vec{a}\cdot\vec{a}-\vec{a}\cdot\vec{p}+\vec{p}\cdot\vec{a}+\vec{p}\cdot\vec{p}.$$\n$$=-|\vec{a}|^2+|\vec{p}|^2=-r^2+r^2=0.$$\nSince the dot product is zero, $\overrightarrow{PA}\perp\overrightarrow{PB}$, i.e. $\angle APB=90^\circ$. $\blacksquare$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 28</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">A parallelogram has adjacent sides represented by $\vec{a}$ and $\vec{b}$. Prove that the diagonals are perpendicular if and only if the parallelogram is a rhombus (i.e. $|\vec{a}|=|\vec{b}|$).</div>
+<details><summary>Show solution</summary><div class="solution">The diagonals of the parallelogram are represented by $\vec{a}+\vec{b}$ and $\vec{a}-\vec{b}$.\n\nCompute their dot product:\n$$(\vec{a}+\vec{b})\cdot(\vec{a}-\vec{b})=\vec{a}\cdot\vec{a}-\vec{a}\cdot\vec{b}+\vec{b}\cdot\vec{a}-\vec{b}\cdot\vec{b}=|\vec{a}|^2-|\vec{b}|^2.$$\nThe diagonals are perpendicular\n$$\iff (\vec{a}+\vec{b})\cdot(\vec{a}-\vec{b})=0\iff |\vec{a}|^2=|\vec{b}|^2\iff |\vec{a}|=|\vec{b}|,$$\nwhich is exactly the condition that the adjacent sides are equal, i.e. the parallelogram is a rhombus. $\blacksquare$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 29</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">In triangle $OAB$, $M$ and $N$ are the midpoints of $OA$ and $OB$ respectively. Use vectors to prove that $MN$ is parallel to $AB$ and half its length.</div>
+<details><summary>Show solution</summary><div class="solution">Take $O$ as origin with $\overrightarrow{OA}=\vec{a}$ and $\overrightarrow{OB}=\vec{b}$. Then\n$$\overrightarrow{OM}=\tfrac12\vec{a},\qquad \overrightarrow{ON}=\tfrac12\vec{b}.$$\nSo\n$$\overrightarrow{MN}=\overrightarrow{ON}-\overrightarrow{OM}=\tfrac12(\vec{b}-\vec{a})=\tfrac12\,\overrightarrow{AB}.$$\nSince $\overrightarrow{MN}$ is a scalar multiple of $\overrightarrow{AB}$, they are parallel, and $|\overrightarrow{MN}|=\tfrac12|\overrightarrow{AB}|$. $\blacksquare$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 30</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Show that the points $A(1,2)$, $B(3,5)$ and $C(7,11)$ are collinear.</div>
+<details><summary>Show solution</summary><div class="solution">Form two displacement vectors from $A$:\n$$\overrightarrow{AB}=2\vec{i}+3\vec{j},\qquad \overrightarrow{AC}=6\vec{i}+9\vec{j}.$$\nSince $\overrightarrow{AC}=3(2\vec{i}+3\vec{j})=3\,\overrightarrow{AB}$, the vectors $\overrightarrow{AB}$ and $\overrightarrow{AC}$ are parallel and share the point $A$. Therefore $A$, $B$, $C$ are collinear. $\blacksquare$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 31</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find a unit vector perpendicular to $\vec{a}=3\vec{i}+4\vec{j}$.</div>
+<details><summary>Show solution</summary><div class="solution">A vector perpendicular to $3\vec{i}+4\vec{j}$ is obtained by swapping components and negating one: $\vec{n}=4\vec{i}-3\vec{j}$ (check: $\vec{a}\cdot\vec{n}=12-12=0$).\n\nIts magnitude is $|\vec{n}|=\sqrt{16+9}=5$, so a unit vector is\n$$\hat{n}=\tfrac{4}{5}\vec{i}-\tfrac{3}{5}\vec{j}.$$\n(The opposite vector $-\tfrac45\vec{i}+\tfrac35\vec{j}$ is also acceptable.)</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 32</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">The point $M(3,1)$ is the midpoint of the interval $AB$, where $A=(-1,4)$. Find the coordinates of $B$.</div>
+<details><summary>Show solution</summary><div class="solution">Since $M$ is the midpoint, $\overrightarrow{OM}=\tfrac12(\overrightarrow{OA}+\overrightarrow{OB})$, so\n$$\overrightarrow{OB}=2\,\overrightarrow{OM}-\overrightarrow{OA}=2(3,1)-(-1,4)=(6+1,\ 2-4)=(7,-2).$$\nSo $B=(7,-2)$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 33</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Three forces act on a particle: $\vec{F_1}=3\vec{i}+2\vec{j}$, $\vec{F_2}=-\vec{i}+4\vec{j}$ and $\vec{F_3}$. If the particle is in equilibrium, find $\vec{F_3}$ and its magnitude.</div>
+<details><summary>Show solution</summary><div class="solution">For equilibrium the resultant is zero: $\vec{F_1}+\vec{F_2}+\vec{F_3}=\vec{0}$.\n$$\vec{F_1}+\vec{F_2}=(3-1)\vec{i}+(2+4)\vec{j}=2\vec{i}+6\vec{j}.$$\n$$\vec{F_3}=-(2\vec{i}+6\vec{j})=-2\vec{i}-6\vec{j}.$$\nMagnitude:\n$$|\vec{F_3}|=\sqrt{(-2)^2+(-6)^2}=\sqrt{40}=2\sqrt{10}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 34</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A boat heads directly across a river with velocity $6\vec{j}$ m/s, while the current flows with velocity $2\vec{i}$ m/s. Find the resultant velocity of the boat, its speed, and the angle it makes with the bank (the direction of $\vec{i}$).</div>
+<details><summary>Show solution</summary><div class="solution">Resultant velocity:\n$$\vec{v}=2\vec{i}+6\vec{j}\ \text{m/s}.$$\nSpeed:\n$$|\vec{v}|=\sqrt{2^2+6^2}=\sqrt{40}=2\sqrt{10}\approx6.3\ \text{m/s}.$$\nAngle with the bank:\n$$\tan\theta=\frac{6}{2}=3\ \Rightarrow\ \theta=\arctan3\approx71.6^\circ.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 35</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the exact angle between $\vec{a}=\sqrt{3}\,\vec{i}+\vec{j}$ and $\vec{b}=\vec{i}+\sqrt{3}\,\vec{j}$.</div>
+<details><summary>Show solution</summary><div class="solution">$$\vec{a}\cdot\vec{b}=(\sqrt3)(1)+(1)(\sqrt3)=2\sqrt3.$$\n$$|\vec{a}|=\sqrt{3+1}=2,\qquad |\vec{b}|=\sqrt{1+3}=2.$$\n$$\cos\theta=\frac{2\sqrt3}{2\times2}=\frac{\sqrt3}{2}.$$\nHence $\theta=30^\circ$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 36</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A projectile is launched from the origin with initial velocity $20\vec{i}+30\vec{j}$ (m/s). Taking the acceleration due to gravity as $-10\vec{j}$ m/s$^2$, find the position vector $\vec{r}(t)$, the time at which it returns to ground level, and the horizontal range.</div>
+<details><summary>Show solution</summary><div class="solution">Integrate the acceleration $\vec{a}=-10\vec{j}$:\n$$\vec{v}(t)=20\vec{i}+(30-10t)\vec{j},$$\n$$\vec{r}(t)=20t\,\vec{i}+\left(30t-5t^2\right)\vec{j},$$\nusing $\vec{r}(0)=\vec{0}$.\n\nGround level is $y=0$: $30t-5t^2=5t(6-t)=0$, so $t=6$ s (taking $t&gt;0$).\n\nHorizontal range: $x(6)=20\times6=120$ m.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 37</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A projectile has velocity vector $\vec{v}(t)=15\vec{i}+(20-10t)\vec{j}$ m/s. Find its speed when $t=1$ s.</div>
+<details><summary>Show solution</summary><div class="solution">At $t=1$:\n$$\vec{v}(1)=15\vec{i}+(20-10)\vec{j}=15\vec{i}+10\vec{j}.$$\nSpeed:\n$$|\vec{v}(1)|=\sqrt{15^2+10^2}=\sqrt{225+100}=\sqrt{325}=5\sqrt{13}\ \text{m/s}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 38</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A ball is projected from ground level at $40$ m/s at an angle of $30^\circ$ above the horizontal. Taking $g=10$ m/s$^2$, find the greatest height reached.</div>
+<details><summary>Show solution</summary><div class="solution">The initial vertical component of velocity is $40\sin30^\circ=40\times\tfrac12=20$ m/s. The vertical velocity is $v_y=20-10t$.\n\nGreatest height occurs when $v_y=0$: $20-10t=0\Rightarrow t=2$ s.\n\nVertical displacement: $y=20t-5t^2$, so at $t=2$,\n$$y=20(2)-5(2)^2=40-20=20\ \text{m}.$$\nThe greatest height is $20$ m.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 39</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A projectile is fired from ground level with speed $50$ m/s at an angle $\theta$ where $\sin\theta=\tfrac35$ and $\cos\theta=\tfrac45$. Taking $g=10$ m/s$^2$, find the time of flight and the horizontal range.</div>
+<details><summary>Show solution</summary><div class="solution">Initial components: $v_x=50\times\tfrac45=40$ m/s, $v_y=50\times\tfrac35=30$ m/s.\n\nVertical displacement $y=30t-5t^2$. Time of flight from $y=0$:\n$$30t-5t^2=5t(6-t)=0\Rightarrow t=6\ \text{s}.$$\nHorizontal range:\n$$x=40\times6=240\ \text{m}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 40</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">A projectile is launched from the origin with speed $30$ m/s at an angle $\theta$ where $\cos\theta=\tfrac45$ and $\sin\theta=\tfrac35$. Taking $g=10$ m/s$^2$, derive the Cartesian equation of its trajectory $y$ in terms of $x$.</div>
+<details><summary>Show solution</summary><div class="solution">Initial components: $v_x=30\times\tfrac45=24$, $v_y=30\times\tfrac35=18$.\n\nParametric equations:\n$$x=24t,\qquad y=18t-5t^2.$$\nFrom the first, $t=\dfrac{x}{24}$. Substitute:\n$$y=18\cdot\frac{x}{24}-5\left(\frac{x}{24}\right)^2=\frac{3}{4}x-\frac{5}{576}x^2.$$\nSo the trajectory is $y=\dfrac34x-\dfrac{5}{576}x^2$, a parabola.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 41</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">A projectile is fired from ground level at $20$ m/s. Taking $g=10$ m/s$^2$, find the two possible angles of projection that give a horizontal range of $20\sqrt{3}$ m.</div>
+<details><summary>Show solution</summary><div class="solution">With launch angle $\theta$, $v_x=20\cos\theta$, $v_y=20\sin\theta$. Time of flight $T=\dfrac{2v_y}{g}=\dfrac{40\sin\theta}{10}=4\sin\theta$.\n\nRange:\n$$R=v_x T=20\cos\theta\cdot4\sin\theta=80\sin\theta\cos\theta=40\sin2\theta.$$\nSet $40\sin2\theta=20\sqrt3$:\n$$\sin2\theta=\frac{\sqrt3}{2}\Rightarrow 2\theta=60^\circ\ \text{or}\ 120^\circ.$$\nHence $\theta=30^\circ$ or $\theta=60^\circ$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 42</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A projectile is launched from the origin with initial velocity $30\vec{i}+40\vec{j}$ m/s, with gravity $-10\vec{j}$ m/s$^2$. Find the velocity vector at $t=2$ s, and hence the speed and the angle of the velocity above the horizontal at that instant.</div>
+<details><summary>Show solution</summary><div class="solution">Velocity: $\vec{v}(t)=30\vec{i}+(40-10t)\vec{j}$. At $t=2$:\n$$\vec{v}(2)=30\vec{i}+20\vec{j}.$$\nSpeed:\n$$|\vec{v}(2)|=\sqrt{30^2+20^2}=\sqrt{1300}=10\sqrt{13}\approx36.1\ \text{m/s}.$$\nAngle above horizontal:\n$$\tan\alpha=\frac{20}{30}=\frac23\Rightarrow\alpha\approx33.7^\circ.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 43</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">A projectile is fired from level ground with fixed speed $V$ at an angle $\theta$ to the horizontal, with gravity $g$. Prove that the range is maximised when $\theta=45^\circ$.</div>
+<details><summary>Show solution</summary><div class="solution">Components: $v_x=V\cos\theta$, $v_y=V\sin\theta$. Time of flight $T=\dfrac{2V\sin\theta}{g}$.\n\nRange:\n$$R=V\cos\theta\cdot\frac{2V\sin\theta}{g}=\frac{2V^2\sin\theta\cos\theta}{g}=\frac{V^2\sin2\theta}{g}.$$\nFor fixed $V$ and $g$, $R$ is maximised when $\sin2\theta$ is greatest, i.e. $\sin2\theta=1$. This occurs when $2\theta=90^\circ$, that is $\theta=45^\circ$, giving maximum range $\dfrac{V^2}{g}$. $\blacksquare$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 44</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">A ball is projected from the origin with speed $25$ m/s at an angle $\theta$ where $\cos\theta=\tfrac35$ and $\sin\theta=\tfrac45$. A vertical wall of height $15$ m stands at horizontal distance $18$ m from the launch point. Taking $g=10$ m/s$^2$, determine whether the ball clears the wall.</div>
+<details><summary>Show solution</summary><div class="solution">Components: $v_x=25\times\tfrac35=15$ m/s, $v_y=25\times\tfrac45=20$ m/s.\n$$x=15t,\qquad y=20t-5t^2.$$\nThe ball reaches the wall ($x=18$) when $t=\dfrac{18}{15}=1.2$ s.\n\nHeight there:\n$$y=20(1.2)-5(1.2)^2=24-7.2=16.8\ \text{m}.$$\nSince $16.8&gt;15$, the ball clears the wall (by $1.8$ m).</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 45</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">A projectile is fired from level ground with speed $20$ m/s ($g=10$ m/s$^2$). Show that launch angles of $30^\circ$ and $60^\circ$ give the same horizontal range, and find that range.</div>
+<details><summary>Show solution</summary><div class="solution">The range is $R=\dfrac{V^2\sin2\theta}{g}$.\n\nFor $\theta=30^\circ$: $\sin2\theta=\sin60^\circ=\tfrac{\sqrt3}{2}$.\nFor $\theta=60^\circ$: $\sin2\theta=\sin120^\circ=\tfrac{\sqrt3}{2}$.\n\nSince $\sin(180^\circ-2\theta)=\sin2\theta$, complementary angles $\theta$ and $90^\circ-\theta$ always give equal ranges. Here both give\n$$R=\frac{20^2\times\tfrac{\sqrt3}{2}}{10}=\frac{400}{10}\cdot\frac{\sqrt3}{2}=20\sqrt3\ \text{m}\approx34.6\ \text{m}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 46</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">For any two vectors $\vec{a}$ and $\vec{b}$, prove the parallelogram law: $|\vec{a}+\vec{b}|^2+|\vec{a}-\vec{b}|^2=2\left(|\vec{a}|^2+|\vec{b}|^2\right)$.</div>
+<details><summary>Show solution</summary><div class="solution">Use $|\vec{u}|^2=\vec{u}\cdot\vec{u}$ and expand each term.\n$$|\vec{a}+\vec{b}|^2=(\vec{a}+\vec{b})\cdot(\vec{a}+\vec{b})=|\vec{a}|^2+2\vec{a}\cdot\vec{b}+|\vec{b}|^2.$$\n$$|\vec{a}-\vec{b}|^2=(\vec{a}-\vec{b})\cdot(\vec{a}-\vec{b})=|\vec{a}|^2-2\vec{a}\cdot\vec{b}+|\vec{b}|^2.$$\nAdding, the $2\vec{a}\cdot\vec{b}$ terms cancel:\n$$|\vec{a}+\vec{b}|^2+|\vec{a}-\vec{b}|^2=2|\vec{a}|^2+2|\vec{b}|^2=2\left(|\vec{a}|^2+|\vec{b}|^2\right).\ \blacksquare$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 47</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Two vectors satisfy $|\vec{a}|=3$, $|\vec{b}|=5$, and the angle between them is $60^\circ$. Find $|\vec{a}+\vec{b}|$.</div>
+<details><summary>Show solution</summary><div class="solution">First $\vec{a}\cdot\vec{b}=|\vec{a}||\vec{b}|\cos60^\circ=3\times5\times\tfrac12=\tfrac{15}{2}$.\n\nThen\n$$|\vec{a}+\vec{b}|^2=|\vec{a}|^2+2\vec{a}\cdot\vec{b}+|\vec{b}|^2=9+2\left(\tfrac{15}{2}\right)+25=9+15+25=49.$$\nHence $|\vec{a}+\vec{b}|=\sqrt{49}=7$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 48</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find a vector of magnitude $10$ that is perpendicular to $\vec{a}=3\vec{i}-4\vec{j}$.</div>
+<details><summary>Show solution</summary><div class="solution">A vector perpendicular to $3\vec{i}-4\vec{j}$ is $\vec{n}=4\vec{i}+3\vec{j}$ (check: $\vec{a}\cdot\vec{n}=12-12=0$).\n\nSince $|\vec{n}|=\sqrt{16+9}=5$, scale to magnitude $10$ by multiplying by $2$:\n$$\vec{v}=2\vec{n}=8\vec{i}+6\vec{j}.$$\n(The opposite vector $-8\vec{i}-6\vec{j}$ is also valid.)</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 49</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">An aeroplane flies with velocity $200\vec{j}$ km/h (due north) in still air. A wind blows with velocity $50\vec{i}$ km/h (due east). Find the resultant velocity of the plane over the ground and its ground speed (as an exact value).</div>
+<details><summary>Show solution</summary><div class="solution">Resultant velocity:\n$$\vec{v}=50\vec{i}+200\vec{j}\ \text{km/h}.$$\nGround speed:\n$$|\vec{v}|=\sqrt{50^2+200^2}=\sqrt{2500+40000}=\sqrt{42500}=50\sqrt{17}\ \text{km/h}\approx206\ \text{km/h}.$$\n(The plane is pushed to a bearing of $\arctan\tfrac{50}{200}\approx14^\circ$ east of north.)</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 50</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">A stone is thrown horizontally at $20$ m/s from the top of a cliff $45$ m high. Taking gravity as $-10\vec{j}$ m/s$^2$ and the launch point as the origin, find the position vector $\vec{r}(t)$, the time to reach the ground, the horizontal distance travelled, and the speed on impact.</div>
+<details><summary>Show solution</summary><div class="solution">Initial velocity $20\vec{i}$; the ground is at $y=-45$. Integrating gravity:\n$$\vec{v}(t)=20\vec{i}-10t\,\vec{j},\qquad \vec{r}(t)=20t\,\vec{i}-5t^2\,\vec{j}.$$\nGround reached when $y=-45$: $-5t^2=-45\Rightarrow t^2=9\Rightarrow t=3$ s.\n\nHorizontal distance: $x=20\times3=60$ m.\n\nImpact velocity: $\vec{v}(3)=20\vec{i}-30\vec{j}$, so speed\n$$|\vec{v}(3)|=\sqrt{20^2+30^2}=\sqrt{1300}=10\sqrt{13}\approx36.1\ \text{m/s}.$$</div></details></div></div>
+<footer>3U Maths &middot; Original NSW HSC Mathematics Extension 1 practice questions by Ghalib Ahmad. Not affiliated with or endorsed by NESA. Questions are original and exam-style, not reproductions of past papers.</footer>
+</body></html>

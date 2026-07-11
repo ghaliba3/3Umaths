@@ -1,0 +1,547 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Functions &amp; Polynomials — 3U Maths</title>
+<style>
+:root{--bg:#0f1420;--card:#161d2e;--ink:#e8eef7;--mut:#95a3ba;--accent:#31c48d;--line:#26314a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"SF Pro Text","Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 80px}
+header.site{border-bottom:1px solid var(--line)}
+.hero{max-width:900px;margin:0 auto;padding:40px 20px 28px}
+.hero h1{font-size:40px;margin:0 0 6px;letter-spacing:-.5px}
+.hero p{color:var(--mut);margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:24px}
+.tcard{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;transition:.15s}
+.tcard:hover{border-color:var(--accent);transform:translateY(-2px);text-decoration:none}
+.tcard h3{margin:0 0 6px;font-size:22px;color:var(--ink)}
+.tcard .n{color:var(--mut);font-size:14px}
+.back{display:inline-block;margin-bottom:18px;color:var(--mut)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:16px 0}
+.q .head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.q .num{font-weight:700;font-size:18px}
+.badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:.5px}
+.badge.marks{background:rgba(49,196,141,.15);color:#7fe3bb;border:1px solid rgba(49,196,141,.35)}
+.badge.easy{background:rgba(46,204,113,.14);color:#7ee6a8;border:1px solid rgba(46,204,113,.4)}
+.badge.medium{background:rgba(224,167,46,.14);color:#f0cd84;border:1px solid rgba(224,167,46,.4)}
+.badge.hard{background:rgba(229,83,60,.14);color:#f0937f;border:1px solid rgba(229,83,60,.4)}
+.qbody{white-space:pre-wrap}
+details{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+summary{cursor:pointer;color:var(--accent);font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"\25B8  ";color:var(--accent)}
+details[open] summary::before{content:"\25BE  "}
+.solution{white-space:pre-wrap;margin-top:12px;color:#dbe4f2}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px;padding:24px 20px;text-align:center}
+.note{color:var(--mut);font-size:13px;margin-top:26px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  svg: { fontCache: 'global' }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+</head><body><div class="wrap"><a class="back" href="index.html">&larr; All topics</a>
+<h1>Functions &amp; Polynomials</h1><p style="color:var(--mut)">50 questions with worked solutions</p>
+<div class="q"><div class="head"><span class="num">Question 1</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">Solve $|2x-3|=7$.</div>
+<details><summary>Show solution</summary><div class="solution">The equation $|2x-3|=7$ splits into two cases.
+
+$2x-3=7 \Rightarrow 2x=10 \Rightarrow x=5$.
+
+$2x-3=-7 \Rightarrow 2x=-4 \Rightarrow x=-2$.
+
+Therefore $x=5$ or $x=-2$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 2</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Solve $|x+4|=2x-1$.</div>
+<details><summary>Show solution</summary><div class="solution">Since the left side is non-negative, we need the right side $2x-1\ge 0$, i.e. $x\ge \frac{1}{2}$.
+
+Case 1: $x+4=2x-1 \Rightarrow 5=x$, so $x=5$. This satisfies $x\ge\frac12$, so it is valid.
+
+Case 2: $x+4=-(2x-1)=-2x+1 \Rightarrow 3x=-3 \Rightarrow x=-1$. This does not satisfy $x\ge\frac12$, so it is rejected.
+
+Therefore the only solution is $x=5$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 3</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">Solve $|2x-1|&lt;5$.</div>
+<details><summary>Show solution</summary><div class="solution">The inequality $|2x-1|&lt;5$ is equivalent to
+$$-5&lt;2x-1&lt;5.$$
+Adding $1$ throughout: $-4&lt;2x&lt;6$.
+
+Dividing by $2$: $-2&lt;x&lt;3$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 4</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">Solve $|3x+2|\ge 4$.</div>
+<details><summary>Show solution</summary><div class="solution">The inequality $|3x+2|\ge 4$ holds when $3x+2\ge 4$ or $3x+2\le -4$.
+
+$3x+2\ge 4 \Rightarrow 3x\ge 2 \Rightarrow x\ge \frac{2}{3}$.
+
+$3x+2\le -4 \Rightarrow 3x\le -6 \Rightarrow x\le -2$.
+
+Therefore $x\le -2$ or $x\ge \frac{2}{3}$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 5</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Solve $|x-2|&lt;|x+4|$.</div>
+<details><summary>Show solution</summary><div class="solution">Since both sides are non-negative, square both sides:
+$$(x-2)^2&lt;(x+4)^2.$$
+Expanding: $x^2-4x+4&lt;x^2+8x+16$.
+
+Cancelling $x^2$: $-4x+4&lt;8x+16$, so $-12&lt;12x$, giving $x&gt;-1$.
+
+Geometrically this says the point $x$ is closer to $2$ than to $-4$, which occurs to the right of the midpoint $-1$. Therefore $x&gt;-1$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 6</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Solve $|x-1|+|x+2|=5$.</div>
+<details><summary>Show solution</summary><div class="solution">The critical points are $x=1$ and $x=-2$. Consider three regions.
+
+For $x\ge 1$: both expressions are non-negative, so $(x-1)+(x+2)=2x+1=5 \Rightarrow x=2$, which satisfies $x\ge 1$. Valid.
+
+For $-2\le x&lt;1$: $(1-x)+(x+2)=3$, which can never equal $5$. No solution here.
+
+For $x&lt;-2$: $(1-x)+(-x-2)=-2x-1=5 \Rightarrow -2x=6 \Rightarrow x=-3$, which satisfies $x&lt;-2$. Valid.
+
+Therefore $x=-3$ or $x=2$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 7</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Sketch the graph of $y=|x^2-4|$, clearly showing the $x$-intercepts, the $y$-intercept and the coordinates of any turning points. State the range.</div>
+<details><summary>Show solution</summary><div class="solution">First consider $y=x^2-4$, an upward parabola with vertex $(0,-4)$ and $x$-intercepts $x=\pm 2$.
+
+Taking the absolute value reflects the portion where $x^2-4&lt;0$ (that is, $-2&lt;x&lt;2$) up above the $x$-axis.
+
+Key features of $y=|x^2-4|$:
+- $x$-intercepts at $x=-2$ and $x=2$ (where the graph touches the axis with sharp corners).
+- $y$-intercept: $|0-4|=4$, so $(0,4)$.
+- A local maximum at $(0,4)$ (the reflected vertex) and local minima at the corners $(\pm 2,0)$.
+
+The outer branches (for $|x|&gt;2$) rise as the original parabola. The range is $y\ge 0$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 8</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">On the same axes sketch $y=|2x-6|$ and $y=x$, and hence find all points of intersection.</div>
+<details><summary>Show solution</summary><div class="solution">The graph $y=|2x-6|$ is a V-shape with vertex where $2x-6=0$, i.e. $(3,0)$, and $y$-intercept $6$. The line $y=x$ passes through the origin with gradient $1$.
+
+To find intersections, solve $|2x-6|=x$ (requiring $x\ge 0$).
+
+Case 1: $2x-6=x \Rightarrow x=6$, giving point $(6,6)$.
+
+Case 2: $2x-6=-x \Rightarrow 3x=6 \Rightarrow x=2$, giving point $(2,2)$.
+
+Both satisfy $x\ge 0$. The graphs meet at $(2,2)$ and $(6,6)$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 9</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Solve $\dfrac{x-1}{x+2}&gt;0$.</div>
+<details><summary>Show solution</summary><div class="solution">The expression is zero at $x=1$ and undefined at $x=-2$. A quotient is positive when numerator and denominator have the same sign.
+
+Both positive: $x-1&gt;0$ and $x+2&gt;0 \Rightarrow x&gt;1$.
+
+Both negative: $x-1&lt;0$ and $x+2&lt;0 \Rightarrow x&lt;-2$.
+
+Therefore $x&lt;-2$ or $x&gt;1$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 10</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Solve $\dfrac{x}{x-3}\le 2$.</div>
+<details><summary>Show solution</summary><div class="solution">Bring everything to one side (do not multiply by $x-3$ since its sign is unknown):
+$$\frac{x}{x-3}-2\le 0 \Rightarrow \frac{x-2(x-3)}{x-3}\le 0 \Rightarrow \frac{6-x}{x-3}\le 0.$$
+Multiplying numerator and denominator considerations by $-1$ (flip inequality): $\dfrac{x-6}{x-3}\ge 0$.
+
+This is zero at $x=6$ and undefined at $x=3$. The quotient is positive (or zero) when both factors have the same sign: $x&lt;3$ or $x\ge 6$ (with $x=6$ allowed but $x=3$ excluded).
+
+Therefore $x&lt;3$ or $x\ge 6$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 11</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Solve $x^3-4x&gt;0$.</div>
+<details><summary>Show solution</summary><div class="solution">Factorise: $x^3-4x=x(x^2-4)=x(x-2)(x+2)$.
+
+The critical points are $x=-2,0,2$. Testing the sign of $x(x-2)(x+2)$ in each interval:
+- $x&lt;-2$: $(-)(-)(-)=-$ negative.
+- $-2&lt;x&lt;0$: $(-)(-)(+)=+$ positive.
+- $0&lt;x&lt;2$: $(+)(-)(+)=-$ negative.
+- $x&gt;2$: $(+)(+)(+)=+$ positive.
+
+Therefore $-2&lt;x&lt;0$ or $x&gt;2$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 12</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Solve $|x-3|\le |2x|$.</div>
+<details><summary>Show solution</summary><div class="solution">Both sides are non-negative, so square both sides:
+$$(x-3)^2\le (2x)^2 = 4x^2.$$
+Expanding: $x^2-6x+9\le 4x^2$, so $0\le 3x^2+6x-9$, i.e. $x^2+2x-3\ge 0$.
+
+Factorising: $(x+3)(x-1)\ge 0$, giving $x\le -3$ or $x\ge 1$.
+
+Therefore $x\le -3$ or $x\ge 1$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 13</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Solve $|x^2-4|\le 3$.</div>
+<details><summary>Show solution</summary><div class="solution">The inequality is equivalent to
+$$-3\le x^2-4\le 3.$$
+Adding $4$ throughout: $1\le x^2\le 7$.
+
+The condition $x^2\ge 1$ gives $x\le -1$ or $x\ge 1$; the condition $x^2\le 7$ gives $-\sqrt{7}\le x\le \sqrt{7}$.
+
+Intersecting these: $-\sqrt{7}\le x\le -1$ or $1\le x\le \sqrt{7}$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 14</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Given $f(x)=x^2-1$, sketch $y=\dfrac{1}{f(x)}=\dfrac{1}{x^2-1}$, showing all asymptotes and key points.</div>
+<details><summary>Show solution</summary><div class="solution">The zeros of $f(x)$ occur at $x=\pm 1$; these become vertical asymptotes of $\dfrac{1}{f(x)}$.
+
+As $x\to\pm\infty$, $f(x)\to\infty$, so $\dfrac{1}{f(x)}\to 0^+$: the $x$-axis $y=0$ is a horizontal asymptote.
+
+Sign analysis: for $|x|&gt;1$, $f(x)&gt;0$ so the reciprocal is positive and lies just above $y=0$, rising to $+\infty$ near the asymptotes. For $-1&lt;x&lt;1$, $f(x)&lt;0$ so the reciprocal is negative, diving to $-\infty$ near $x=\pm 1$.
+
+Key point: at $x=0$, $f(0)=-1$, so $\dfrac{1}{f(0)}=-1$, giving the local maximum $(0,-1)$ of the middle branch. Where $f(x)=1$ (at $x=\pm\sqrt2$), the reciprocal equals $1$.
+
+The graph is even (symmetric in the $y$-axis): three branches, the middle one a downward hump with maximum $(0,-1)$, and two outer branches decreasing/increasing toward $y=0$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 15</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Given $f(x)=x^2-4$, sketch $y=\sqrt{f(x)}=\sqrt{x^2-4}$, stating the domain.</div>
+<details><summary>Show solution</summary><div class="solution">We require $f(x)\ge 0$, i.e. $x^2-4\ge 0$, giving the domain $x\le -2$ or $x\ge 2$.
+
+At $x=\pm 2$, $f(x)=0$, so $y=0$: the graph starts at the points $(\pm 2,0)$.
+
+Since $\sqrt{x^2-4}=\sqrt{(x-2)(x+2)}$ and for large $|x|$, $\sqrt{x^2-4}\approx |x|$, the two branches approach the lines $y=|x|$ from below as $x\to\pm\infty$.
+
+The function is even, so the graph is symmetric in the $y$-axis: two increasing branches (one for $x\ge 2$, its mirror for $x\le -2$), each starting at height $0$ with a vertical tangent at the endpoint and rising thereafter. The range is $y\ge 0$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 16</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">The line $f(x)=x-2$ is given. Describe and sketch the graph of $y=[f(x)]^2$, comparing it with $y=f(x)$.</div>
+<details><summary>Show solution</summary><div class="solution">We have $y=[f(x)]^2=(x-2)^2$, an upward parabola.
+
+Key features:
+- Wherever $f(x)=0$ (at $x=2$) the squared graph touches the $x$-axis, giving a minimum $(2,0)$.
+- $y=[f(x)]^2\ge 0$ everywhere, so the graph never goes below the $x$-axis.
+- Where $f(x)=\pm 1$ (i.e. $x=3$ or $x=1$), we get $y=1$; where $f(x)=\pm 2$ (i.e. $x=4$ or $x=0$), $y=4$, so the $y$-intercept is $4$.
+- For $|f(x)|&gt;1$ the squared value is larger than $|f|$; for $0&lt;|f(x)|&lt;1$ it is smaller.
+
+Thus the straight line is transformed into a parabola with vertex at the line's $x$-intercept $(2,0)$, symmetric about $x=2$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 17</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Using addition of ordinates, sketch $y=x+\dfrac{1}{x}$ and determine the coordinates of any turning points.</div>
+<details><summary>Show solution</summary><div class="solution">Write $y=x+\dfrac1x$ as the sum of the line $y=x$ and the hyperbola $y=\dfrac1x$.
+
+As $x\to\infty$, $\dfrac1x\to 0$, so the curve approaches the line $y=x$ (an oblique asymptote). As $x\to 0^+$, $\dfrac1x\to+\infty$, so the curve rises to $+\infty$; the $y$-axis is a vertical asymptote.
+
+The function is odd, so the graph has point symmetry about the origin.
+
+Turning points: $y'=1-\dfrac{1}{x^2}=0 \Rightarrow x^2=1 \Rightarrow x=\pm 1$. At $x=1$, $y=2$ (minimum for $x&gt;0$); at $x=-1$, $y=-2$ (maximum for $x&lt;0$).
+
+So the branch for $x&gt;0$ has minimum $(1,2)$ and the branch for $x&lt;0$ has maximum $(-1,-2)$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 18</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Let $f(x)=x^2$ and $g(x)=x-1$. Find $f(g(x))$ and $g(f(x))$, and solve $f(g(x))=g(f(x))$.</div>
+<details><summary>Show solution</summary><div class="solution">$f(g(x))=f(x-1)=(x-1)^2$.
+
+$g(f(x))=g(x^2)=x^2-1$.
+
+Setting them equal: $(x-1)^2=x^2-1$.
+
+Expanding the left side: $x^2-2x+1=x^2-1$, so $-2x+1=-1$, giving $-2x=-2$, i.e. $x=1$.
+
+Therefore $x=1$ is the only solution.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 19</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Let $f(x)=\sqrt{x-1}$ and $g(x)=x^2$. Find $f(g(x))$ and $g(f(x))$, stating the natural domain of each.</div>
+<details><summary>Show solution</summary><div class="solution">$f(g(x))=f(x^2)=\sqrt{x^2-1}$. This requires $x^2-1\ge 0$, so the domain is $x\le -1$ or $x\ge 1$.
+
+$g(f(x))=g(\sqrt{x-1})=\left(\sqrt{x-1}\right)^2=x-1$. However $f$ itself requires $x-1\ge 0$, so although the simplified expression $x-1$ looks defined everywhere, the domain is restricted to $x\ge 1$.
+
+Thus $g(f(x))=x-1$ for $x\ge 1$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 20</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Given $f(x)=x^2-2x-3$, sketch $y=\dfrac{1}{f(x)}$, showing asymptotes and the turning point.</div>
+<details><summary>Show solution</summary><div class="solution">Factorise $f(x)=(x-3)(x+1)$, with zeros at $x=3$ and $x=-1$; these become vertical asymptotes of $\dfrac{1}{f(x)}$.
+
+As $x\to\pm\infty$, $f(x)\to\infty$, so $y\to 0$: the $x$-axis is a horizontal asymptote.
+
+The vertex of the parabola $f$ is at $x=1$ (midway between roots), where $f(1)=1-2-3=-4$. The reciprocal has a turning point there: $\dfrac{1}{-4}=-\dfrac14$, so a local maximum at $\left(1,-\dfrac14\right)$.
+
+Sign: for $x&lt;-1$ or $x&gt;3$, $f&gt;0$ so the reciprocal is positive (rising to $+\infty$ near the asymptotes, tending to $0^+$ far out). For $-1&lt;x&lt;3$, $f&lt;0$ so the reciprocal is negative with the maximum $\left(1,-\dfrac14\right)$. The $y$-intercept: $f(0)=-3$, so $y=-\dfrac13$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 21</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">The parabola $x^2=4ay$ has parametric equations $x=2at,\ y=at^2$. For $a=2$, find the coordinates of the point where $t=-1$.</div>
+<details><summary>Show solution</summary><div class="solution">With $a=2$ and $t=-1$:
+$$x=2at=2(2)(-1)=-4,$$
+$$y=at^2=2(-1)^2=2.$$
+
+Therefore the point is $(-4,2)$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 22</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">A curve has parametric equations $x=2t$ and $y=t^2-1$. Find its Cartesian equation.</div>
+<details><summary>Show solution</summary><div class="solution">From $x=2t$ we have $t=\dfrac{x}{2}$.
+
+Substitute into $y=t^2-1$:
+$$y=\left(\frac{x}{2}\right)^2-1=\frac{x^2}{4}-1.$$
+
+Therefore the Cartesian equation is $y=\dfrac{x^2}{4}-1$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 23</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Points $P(2ap,ap^2)$ and $Q(2aq,aq^2)$ lie on the parabola $x^2=4ay$. Show that the equation of the chord $PQ$ is $y=\dfrac{1}{2}(p+q)x-apq$.</div>
+<details><summary>Show solution</summary><div class="solution">The gradient of $PQ$ is
+$$m=\frac{ap^2-aq^2}{2ap-2aq}=\frac{a(p-q)(p+q)}{2a(p-q)}=\frac{p+q}{2}.$$
+
+Using point $P(2ap,ap^2)$ in point-gradient form:
+$$y-ap^2=\frac{p+q}{2}(x-2ap).$$
+Expanding the right side: $\dfrac{p+q}{2}x-ap(p+q)=\dfrac{p+q}{2}x-ap^2-apq$.
+
+So $y=ap^2+\dfrac{p+q}{2}x-ap^2-apq=\dfrac{p+q}{2}x-apq$.
+
+Therefore the chord $PQ$ is $y=\dfrac{1}{2}(p+q)x-apq$, as required.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 24</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the equation of the tangent to the parabola $x^2=4ay$ at the point $P(2ap,ap^2)$.</div>
+<details><summary>Show solution</summary><div class="solution">From $x^2=4ay$ we have $y=\dfrac{x^2}{4a}$, so $\dfrac{dy}{dx}=\dfrac{x}{2a}$.
+
+At $P$, $x=2ap$, so the gradient is $\dfrac{2ap}{2a}=p$.
+
+Equation of the tangent through $P(2ap,ap^2)$:
+$$y-ap^2=p(x-2ap) \Rightarrow y=px-2ap^2+ap^2=px-ap^2.$$
+
+Therefore the tangent at $P$ is $y=px-ap^2$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 25</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the equation of the normal to $x^2=4ay$ at the point $P(2ap,ap^2)$.</div>
+<details><summary>Show solution</summary><div class="solution">The tangent at $P$ has gradient $p$ (since $\dfrac{dy}{dx}=\dfrac{x}{2a}=p$ at $x=2ap$). Hence the normal has gradient $-\dfrac{1}{p}$ (for $p\ne 0$).
+
+Equation through $P(2ap,ap^2)$:
+$$y-ap^2=-\frac{1}{p}(x-2ap).$$
+Multiplying by $p$: $py-ap^3=-(x-2ap)=-x+2ap$.
+
+Rearranging: $x+py=2ap+ap^3$.
+
+Therefore the normal is $x+py=2ap+ap^3$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 26</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">The chord joining $P(2ap,ap^2)$ and $Q(2aq,aq^2)$ on $x^2=4ay$ passes through the focus $S(0,a)$. Show that $pq=-1$.</div>
+<details><summary>Show solution</summary><div class="solution">From the chord equation (derived from the two points),
+$$y=\frac{p+q}{2}x-apq.$$
+
+Since the focal chord passes through $S(0,a)$, substitute $x=0,\ y=a$:
+$$a=\frac{p+q}{2}(0)-apq=-apq.$$
+
+Dividing both sides by $a$ (with $a\ne 0$): $1=-pq$, so $pq=-1$, as required.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 27</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">The tangents to $x^2=4ay$ at $P(2ap,ap^2)$ and $Q(2aq,aq^2)$ meet at the point $T$. Find the coordinates of $T$.</div>
+<details><summary>Show solution</summary><div class="solution">The tangent at $P$ is $y=px-ap^2$ and the tangent at $Q$ is $y=qx-aq^2$.
+
+Equating: $px-ap^2=qx-aq^2$, so $(p-q)x=a(p^2-q^2)=a(p-q)(p+q)$.
+
+Since $p\ne q$, divide by $(p-q)$: $x=a(p+q)$.
+
+Substitute into the first tangent: $y=p\cdot a(p+q)-ap^2=ap^2+apq-ap^2=apq$.
+
+Therefore $T=\big(a(p+q),\,apq\big)$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 28</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A curve is given parametrically by $x=t+\dfrac{1}{t}$ and $y=t-\dfrac{1}{t}$ (for $t\ne 0$). Show that its Cartesian equation is $x^2-y^2=4$.</div>
+<details><summary>Show solution</summary><div class="solution">Compute $x^2$ and $y^2$:
+$$x^2=\left(t+\frac1t\right)^2=t^2+2+\frac{1}{t^2},$$
+$$y^2=\left(t-\frac1t\right)^2=t^2-2+\frac{1}{t^2}.$$
+
+Subtracting:
+$$x^2-y^2=\left(t^2+2+\frac{1}{t^2}\right)-\left(t^2-2+\frac{1}{t^2}\right)=4.$$
+
+Therefore $x^2-y^2=4$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 29</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">$P(2ap,ap^2)$ and $Q(2aq,aq^2)$ are the endpoints of a focal chord of $x^2=4ay$ (so $pq=-1$). Show that the locus of the midpoint $M$ of $PQ$ is $y=\dfrac{x^2}{2a}+a$.</div>
+<details><summary>Show solution</summary><div class="solution">The midpoint $M$ has coordinates
+$$x=\frac{2ap+2aq}{2}=a(p+q),\qquad y=\frac{ap^2+aq^2}{2}=\frac{a(p^2+q^2)}{2}.$$
+
+Let $s=p+q$. Then $p^2+q^2=s^2-2pq=s^2-2(-1)=s^2+2$ (using $pq=-1$).
+
+So $x=as \Rightarrow s=\dfrac{x}{a}$, and
+$$y=\frac{a(s^2+2)}{2}=\frac{a}{2}\left(\frac{x^2}{a^2}+2\right)=\frac{x^2}{2a}+a.$$
+
+Therefore the locus of $M$ is $y=\dfrac{x^2}{2a}+a$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 30</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A curve has parametric equations $x=\dfrac{2}{t}$ and $y=t^2$ (for $t\ne 0$). Find its Cartesian equation and state any restrictions.</div>
+<details><summary>Show solution</summary><div class="solution">From $x=\dfrac{2}{t}$ we get $t=\dfrac{2}{x}$ (so $x\ne 0$).
+
+Substitute into $y=t^2$:
+$$y=\left(\frac{2}{x}\right)^2=\frac{4}{x^2}.$$
+
+Since $y=t^2&gt;0$ for all $t\ne 0$, the curve satisfies $y&gt;0$.
+
+Therefore the Cartesian equation is $y=\dfrac{4}{x^2}$, with $x\ne 0$ (and $y&gt;0$).</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 31</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">Find the remainder when $P(x)=x^3-2x^2+3x-5$ is divided by $(x-2)$.</div>
+<details><summary>Show solution</summary><div class="solution">By the Remainder Theorem, the remainder is $P(2)$.
+$$P(2)=2^3-2(2)^2+3(2)-5=8-8+6-5=1.$$
+
+Therefore the remainder is $1$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 32</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Show that $(x-1)$ is a factor of $P(x)=x^3-6x^2+11x-6$ and hence factorise $P(x)$ completely.</div>
+<details><summary>Show solution</summary><div class="solution">By the Factor Theorem, $(x-1)$ is a factor if $P(1)=0$.
+$$P(1)=1-6+11-6=0. \checkmark$$
+
+Dividing $P(x)$ by $(x-1)$ gives the quadratic factor $x^2-5x+6$:
+$$x^3-6x^2+11x-6=(x-1)(x^2-5x+6).$$
+
+Factorising the quadratic: $x^2-5x+6=(x-2)(x-3)$.
+
+Therefore $P(x)=(x-1)(x-2)(x-3)$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 33</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Divide $P(x)=2x^3+3x^2-x+5$ by $(x+2)$, stating the quotient and remainder.</div>
+<details><summary>Show solution</summary><div class="solution">Perform polynomial division.
+
+$2x^3\div x=2x^2$; $2x^2(x+2)=2x^3+4x^2$; subtract to get $-x^2-x+5$.
+
+$-x^2\div x=-x$; $-x(x+2)=-x^2-2x$; subtract to get $x+5$.
+
+$x\div x=1$; $1(x+2)=x+2$; subtract to get remainder $3$.
+
+So the quotient is $2x^2-x+1$ and the remainder is $3$.
+
+Check (Remainder Theorem): $P(-2)=2(-8)+3(4)-(-2)+5=-16+12+2+5=3.\checkmark$
+
+Thus $2x^3+3x^2-x+5=(x+2)(2x^2-x+1)+3$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 34</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">The polynomial $P(x)=x^3+ax^2+bx+2$ leaves a remainder of $4$ when divided by $(x-1)$ and a remainder of $-8$ when divided by $(x+2)$. Find $a$ and $b$.</div>
+<details><summary>Show solution</summary><div class="solution">By the Remainder Theorem:
+$$P(1)=1+a+b+2=a+b+3=4 \Rightarrow a+b=1.$$
+$$P(-2)=-8+4a-2b+2=4a-2b-6=-8 \Rightarrow 4a-2b=-2 \Rightarrow 2a-b=-1.$$
+
+Adding $a+b=1$ and $2a-b=-1$: $3a=0$, so $a=0$.
+
+Then $b=1-a=1$.
+
+Therefore $a=0$ and $b=1$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 35</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">The quadratic $2x^2-7x+3=0$ has roots $\alpha$ and $\beta$. Find $\alpha+\beta$ and $\alpha\beta$.</div>
+<details><summary>Show solution</summary><div class="solution">For $ax^2+bx+c=0$, the sum of roots is $-\dfrac{b}{a}$ and the product is $\dfrac{c}{a}$.
+
+Here $a=2,\ b=-7,\ c=3$, so:
+$$\alpha+\beta=-\frac{-7}{2}=\frac{7}{2},\qquad \alpha\beta=\frac{3}{2}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 36</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">The cubic $x^3-4x^2+5x-2=0$ has roots $\alpha,\beta,\gamma$. Write down $\alpha+\beta+\gamma$, $\alpha\beta+\beta\gamma+\gamma\alpha$ and $\alpha\beta\gamma$.</div>
+<details><summary>Show solution</summary><div class="solution">For $x^3+px^2+qx+r=0$ (monic cubic): the sum of roots is $-p$, the sum of pairwise products is $q$, and the product of roots is $-r$.
+
+Here $p=-4,\ q=5,\ r=-2$, so:
+$$\alpha+\beta+\gamma=4,\qquad \alpha\beta+\beta\gamma+\gamma\alpha=5,\qquad \alpha\beta\gamma=2.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 37</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">The equation $x^3-2x^2-x+2=0$ has roots $\alpha,\beta,\gamma$. Find $\alpha^2+\beta^2+\gamma^2$.</div>
+<details><summary>Show solution</summary><div class="solution">From the coefficients: $\alpha+\beta+\gamma=2$ and $\alpha\beta+\beta\gamma+\gamma\alpha=-1$.
+
+Using the identity
+$$\alpha^2+\beta^2+\gamma^2=(\alpha+\beta+\gamma)^2-2(\alpha\beta+\beta\gamma+\gamma\alpha),$$
+we get
+$$\alpha^2+\beta^2+\gamma^2=(2)^2-2(-1)=4+2=6.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 38</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">The quadratic $x^2-5x+6=0$ has roots $\alpha$ and $\beta$. Find the quadratic equation (with integer coefficients) whose roots are $\alpha+1$ and $\beta+1$.</div>
+<details><summary>Show solution</summary><div class="solution">From the original equation: $\alpha+\beta=5$ and $\alpha\beta=6$.
+
+New sum of roots:
+$$(\alpha+1)+(\beta+1)=(\alpha+\beta)+2=5+2=7.$$
+
+New product of roots:
+$$(\alpha+1)(\beta+1)=\alpha\beta+(\alpha+\beta)+1=6+5+1=12.$$
+
+Therefore the required equation is $x^2-7x+12=0$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 39</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">The cubic $x^3-2x^2+3x-4=0$ has roots $\alpha,\beta,\gamma$. Find the monic cubic equation whose roots are $2\alpha,\ 2\beta,\ 2\gamma$.</div>
+<details><summary>Show solution</summary><div class="solution">If $x$ is a root of the original equation and we want a new equation with roots $X=2x$, substitute $x=\dfrac{X}{2}$ into the original:
+$$\left(\frac{X}{2}\right)^3-2\left(\frac{X}{2}\right)^2+3\left(\frac{X}{2}\right)-4=0.$$
+That is $\dfrac{X^3}{8}-\dfrac{X^2}{2}+\dfrac{3X}{2}-4=0$.
+
+Multiplying through by $8$:
+$$X^3-4X^2+12X-32=0.$$
+
+Therefore the required equation is $x^3-4x^2+12x-32=0$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 40</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">The quartic $x^4-2x^3+3x^2-4x+5=0$ has roots $\alpha,\beta,\gamma,\delta$. Find (i) $\alpha+\beta+\gamma+\delta$, (ii) $\alpha\beta\gamma\delta$, and (iii) $\dfrac{1}{\alpha}+\dfrac{1}{\beta}+\dfrac{1}{\gamma}+\dfrac{1}{\delta}$.</div>
+<details><summary>Show solution</summary><div class="solution">For $x^4+bx^3+cx^2+dx+e=0$ the elementary symmetric functions are $\sum\alpha=-b$, $\sum\alpha\beta=c$, $\sum\alpha\beta\gamma=-d$, $\alpha\beta\gamma\delta=e$.
+
+Here $b=-2,\ c=3,\ d=-4,\ e=5$.
+
+(i) $\alpha+\beta+\gamma+\delta=-(-2)=2$.
+
+(ii) $\alpha\beta\gamma\delta=5$.
+
+(iii) The sum of reciprocals is
+$$\frac{1}{\alpha}+\frac{1}{\beta}+\frac{1}{\gamma}+\frac{1}{\delta}=\frac{\sum\alpha\beta\gamma}{\alpha\beta\gamma\delta}=\frac{-d}{e}=\frac{-(-4)}{5}=\frac{4}{5}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 41</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">The roots of $x^3-9x^2+23x-15=0$ are in arithmetic progression. Find the roots.</div>
+<details><summary>Show solution</summary><div class="solution">Let the roots be $a-d,\ a,\ a+d$.
+
+Sum of roots: $(a-d)+a+(a+d)=3a=9$, so $a=3$. Hence $3$ is a root.
+
+Product of roots: $(a-d)\,a\,(a+d)=a(a^2-d^2)=15$. With $a=3$: $3(9-d^2)=15$, so $9-d^2=5$, giving $d^2=4$, i.e. $d=\pm 2$.
+
+Taking $d=2$, the roots are $1,\ 3,\ 5$.
+
+Check sum of pairwise products: $1\cdot3+3\cdot5+5\cdot1=3+15+5=23.\checkmark$
+
+Therefore the roots are $1,\ 3,\ 5$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 42</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Show that $P(x)=x^3-3x+2$ has a repeated root, and hence factorise $P(x)$ completely.</div>
+<details><summary>Show solution</summary><div class="solution">A repeated root $r$ satisfies both $P(r)=0$ and $P'(r)=0$.
+
+$P'(x)=3x^2-3=3(x^2-1)$, which is zero at $x=\pm 1$.
+
+Test in $P$: $P(1)=1-3+2=0$, so $x=1$ is a common zero of $P$ and $P'$ — hence a repeated root. ($P(-1)=-1+3+2=4\ne 0$.)
+
+Since $x=1$ is a double root, $(x-1)^2$ is a factor. Dividing, or matching the product of roots ($=-2$ with roots $1,1,k$ giving $k=-2$):
+$$P(x)=(x-1)^2(x+2).$$
+
+Therefore the repeated root is $x=1$ and $P(x)=(x-1)^2(x+2)$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 43</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Find the remainder when $P(x)=x^4-3x^2+2x-1$ is divided by $(x-1)(x+2)$.</div>
+<details><summary>Show solution</summary><div class="solution">Dividing by a quadratic gives a remainder of degree at most $1$; write it as $R(x)=ax+b$. Then
+$$P(x)=(x-1)(x+2)Q(x)+ax+b.$$
+
+Substitute the zeros of the divisor.
+
+$x=1$: $P(1)=1-3+2-1=-1$, so $a+b=-1$.
+
+$x=-2$: $P(-2)=16-12-4-1=-1$, so $-2a+b=-1$.
+
+Subtracting the second from the first: $(a+b)-(-2a+b)=3a=(-1)-(-1)=0$, so $a=0$, and then $b=-1$.
+
+Therefore the remainder is $-1$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 44</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find all values of $k$ for which $P(x)=x^3-3x^2+k$ has a repeated root.</div>
+<details><summary>Show solution</summary><div class="solution">A repeated root $r$ satisfies $P(r)=0$ and $P'(r)=0$.
+
+$P'(x)=3x^2-6x=3x(x-2)$, so $x=0$ or $x=2$.
+
+At $x=0$: $P(0)=k$, so $P(0)=0$ requires $k=0$.
+
+At $x=2$: $P(2)=8-12+k=k-4$, so $P(2)=0$ requires $k=4$.
+
+Therefore the repeated root occurs when $k=0$ or $k=4$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 45</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">One root of $x^2-kx+18=0$ is twice the other. Find all possible values of $k$.</div>
+<details><summary>Show solution</summary><div class="solution">Let the roots be $\alpha$ and $2\alpha$.
+
+Product of roots: $\alpha\cdot 2\alpha=2\alpha^2=18$, so $\alpha^2=9$, giving $\alpha=\pm 3$.
+
+Sum of roots: $\alpha+2\alpha=3\alpha=k$.
+
+If $\alpha=3$, then $k=9$; if $\alpha=-3$, then $k=-9$.
+
+Therefore $k=9$ or $k=-9$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 46</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Solve $x^2+2x+5=0$ over the complex numbers and verify the sum and product of the roots against the coefficients.</div>
+<details><summary>Show solution</summary><div class="solution">Using the quadratic formula:
+$$x=\frac{-2\pm\sqrt{2^2-4(1)(5)}}{2}=\frac{-2\pm\sqrt{-16}}{2}=\frac{-2\pm 4i}{2}=-1\pm 2i.$$
+
+So the roots are $-1+2i$ and $-1-2i$.
+
+Check sum: $(-1+2i)+(-1-2i)=-2=-\dfrac{b}{a}.\checkmark$
+
+Check product: $(-1+2i)(-1-2i)=(-1)^2-(2i)^2=1-(-4)=5=\dfrac{c}{a}.\checkmark$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 47</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">The equation $2x^3-3x^2+4x-5=0$ has roots $\alpha,\beta,\gamma$. Find $\dfrac{1}{\alpha}+\dfrac{1}{\beta}+\dfrac{1}{\gamma}$.</div>
+<details><summary>Show solution</summary><div class="solution">From the coefficients (dividing conceptually by the leading $2$):
+$$\alpha\beta+\beta\gamma+\gamma\alpha=\frac{4}{2}=2,\qquad \alpha\beta\gamma=\frac{5}{2}.$$
+
+Then
+$$\frac{1}{\alpha}+\frac{1}{\beta}+\frac{1}{\gamma}=\frac{\beta\gamma+\gamma\alpha+\alpha\beta}{\alpha\beta\gamma}=\frac{2}{\tfrac{5}{2}}=\frac{4}{5}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 48</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">The cubic $x^3+2x^2-5x-6=0$ has roots $\alpha,\beta,\gamma$. Find the value of $(1+\alpha)(1+\beta)(1+\gamma)$.</div>
+<details><summary>Show solution</summary><div class="solution">Expand the product:
+$$(1+\alpha)(1+\beta)(1+\gamma)=1+(\alpha+\beta+\gamma)+(\alpha\beta+\beta\gamma+\gamma\alpha)+\alpha\beta\gamma.$$
+
+From the coefficients: $\alpha+\beta+\gamma=-2$, $\alpha\beta+\beta\gamma+\gamma\alpha=-5$, $\alpha\beta\gamma=6$.
+
+So the value is
+$$1+(-2)+(-5)+6=0.$$
+
+(This equals $-P(-1)$, and indeed $P(-1)=-1+2+5-6=0$, confirming the result.)</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 49</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Given that $x=3$ is a root of $x^3-4x^2+x+6=0$, find the remaining roots.</div>
+<details><summary>Show solution</summary><div class="solution">Since $x=3$ is a root, $(x-3)$ is a factor. Check: $P(3)=27-36+3+6=0.\checkmark$
+
+Dividing $x^3-4x^2+x+6$ by $(x-3)$ gives the quadratic factor $x^2-x-2$:
+$$x^3-4x^2+x+6=(x-3)(x^2-x-2).$$
+
+Factorise the quadratic: $x^2-x-2=(x-2)(x+1)$.
+
+Therefore the roots are $x=3,\ x=2,\ x=-1$; the remaining roots are $2$ and $-1$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 50</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">If $\alpha$ and $\beta$ are the roots of $x^2-6x+4=0$, find the quadratic equation with integer coefficients whose roots are $\dfrac{1}{\alpha}$ and $\dfrac{1}{\beta}$.</div>
+<details><summary>Show solution</summary><div class="solution">From the original equation: $\alpha+\beta=6$ and $\alpha\beta=4$.
+
+Sum of new roots:
+$$\frac{1}{\alpha}+\frac{1}{\beta}=\frac{\alpha+\beta}{\alpha\beta}=\frac{6}{4}=\frac{3}{2}.$$
+
+Product of new roots:
+$$\frac{1}{\alpha}\cdot\frac{1}{\beta}=\frac{1}{\alpha\beta}=\frac{1}{4}.$$
+
+So the equation is $x^2-\dfrac{3}{2}x+\dfrac{1}{4}=0$. Multiplying by $4$ to clear fractions:
+$$4x^2-6x+1=0.$$</div></details></div></div>
+<footer>3U Maths &middot; Original NSW HSC Mathematics Extension 1 practice questions by Ghalib Ahmad. Not affiliated with or endorsed by NESA. Questions are original and exam-style, not reproductions of past papers.</footer>
+</body></html>

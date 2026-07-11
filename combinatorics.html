@@ -1,0 +1,334 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combinatorics &amp; Binomial — 3U Maths</title>
+<style>
+:root{--bg:#0f1420;--card:#161d2e;--ink:#e8eef7;--mut:#95a3ba;--accent:#31c48d;--line:#26314a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"SF Pro Text","Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 80px}
+header.site{border-bottom:1px solid var(--line)}
+.hero{max-width:900px;margin:0 auto;padding:40px 20px 28px}
+.hero h1{font-size:40px;margin:0 0 6px;letter-spacing:-.5px}
+.hero p{color:var(--mut);margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:24px}
+.tcard{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;transition:.15s}
+.tcard:hover{border-color:var(--accent);transform:translateY(-2px);text-decoration:none}
+.tcard h3{margin:0 0 6px;font-size:22px;color:var(--ink)}
+.tcard .n{color:var(--mut);font-size:14px}
+.back{display:inline-block;margin-bottom:18px;color:var(--mut)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:16px 0}
+.q .head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.q .num{font-weight:700;font-size:18px}
+.badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:.5px}
+.badge.marks{background:rgba(49,196,141,.15);color:#7fe3bb;border:1px solid rgba(49,196,141,.35)}
+.badge.easy{background:rgba(46,204,113,.14);color:#7ee6a8;border:1px solid rgba(46,204,113,.4)}
+.badge.medium{background:rgba(224,167,46,.14);color:#f0cd84;border:1px solid rgba(224,167,46,.4)}
+.badge.hard{background:rgba(229,83,60,.14);color:#f0937f;border:1px solid rgba(229,83,60,.4)}
+.qbody{white-space:pre-wrap}
+details{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+summary{cursor:pointer;color:var(--accent);font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"\25B8  ";color:var(--accent)}
+details[open] summary::before{content:"\25BE  "}
+.solution{white-space:pre-wrap;margin-top:12px;color:#dbe4f2}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px;padding:24px 20px;text-align:center}
+.note{color:var(--mut);font-size:13px;margin-top:26px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  svg: { fontCache: 'global' }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+</head><body><div class="wrap"><a class="back" href="index.html">&larr; All topics</a>
+<h1>Combinatorics &amp; Binomial</h1><p style="color:var(--mut)">50 questions with worked solutions</p>
+<div class="q"><div class="head"><span class="num">Question 1</span><span class="badge marks">1 mark</span><span class="badge easy">easy</span></div>
+<div class="qbody">A cafe builds a sandwich by choosing one of $4$ breads, one of $5$ fillings and one of $3$ sauces. How many different sandwiches are possible?</div>
+<details><summary>Show solution</summary><div class="solution">By the fundamental (multiplication) counting principle, independent choices multiply:
+$$4 \times 5 \times 3 = 60.$$
+There are $60$ different sandwiches.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 2</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">A number plate consists of $3$ letters (A--Z) followed by $3$ digits (0--9). Letters and digits may repeat. How many distinct plates are possible?</div>
+<details><summary>Show solution</summary><div class="solution">Each of the $3$ letter positions has $26$ choices and each of the $3$ digit positions has $10$ choices:
+$$26^3 \times 10^3 = 17\,576 \times 1000 = 17\,576\,000.$$
+There are $17\,576\,000$ possible plates.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 3</span><span class="badge marks">1 mark</span><span class="badge easy">easy</span></div>
+<div class="qbody">In a race of $7$ runners with no dead heats, in how many ways can the gold, silver and bronze medals be awarded?</div>
+<details><summary>Show solution</summary><div class="solution">Order matters, so this is a permutation of $3$ from $7$:
+$${}^{7}P_{3} = 7 \times 6 \times 5 = 210.$$
+There are $210$ ways.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 4</span><span class="badge marks">1 mark</span><span class="badge easy">easy</span></div>
+<div class="qbody">How many ways are there to choose a team of $4$ players from a squad of $10$?</div>
+<details><summary>Show solution</summary><div class="solution">Order does not matter, so this is a combination:
+$$\binom{10}{4} = \frac{10!}{4!\,6!} = \frac{10 \times 9 \times 8 \times 7}{4 \times 3 \times 2 \times 1} = 210.$$
+There are $210$ possible teams.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 5</span><span class="badge marks">1 mark</span><span class="badge easy">easy</span></div>
+<div class="qbody">How many arrangements are there of all the letters of the word $\text{NUMBERS}$?</div>
+<details><summary>Show solution</summary><div class="solution">The word has $7$ distinct letters, so the number of arrangements is
+$$7! = 5040.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 6</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">How many distinct arrangements are there of all the letters of the word $\text{STATISTICS}$?</div>
+<details><summary>Show solution</summary><div class="solution">There are $10$ letters, with repeats S$\,(3)$, T$\,(3)$, I$\,(2)$, and A, C once each. Dividing by the factorials of the repeats:
+$$\frac{10!}{3!\,3!\,2!} = \frac{3\,628\,800}{6 \times 6 \times 2} = \frac{3\,628\,800}{72} = 50\,400.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 7</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">In how many ways can $8$ people be seated around a circular table, where only relative position matters?</div>
+<details><summary>Show solution</summary><div class="solution">Fixing one person to remove rotational equivalence, the remaining $7$ are arranged in
+$$(8-1)! = 7! = 5040 \text{ ways.}$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 8</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Six people sit around a circular table. In how many arrangements do two particular people, Ann and Bob, sit next to each other?</div>
+<details><summary>Show solution</summary><div class="solution">Treat Ann and Bob as a single block, giving $5$ units around the table:
+$$(5-1)! = 4! = 24 \text{ arrangements of the units.}$$
+Ann and Bob can be ordered within the block in $2!$ ways, so
+$$24 \times 2 = 48.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 9</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">In how many ways can $5$ boys and $3$ girls be arranged in a row so that all $3$ girls stand together?</div>
+<details><summary>Show solution</summary><div class="solution">Treat the $3$ girls as one block, giving $6$ units ($5$ boys $+ 1$ block) to arrange in a row:
+$$6! = 720.$$
+The girls can be arranged within the block in $3! = 6$ ways, so
+$$720 \times 6 = 4320.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 10</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">In how many ways can $4$ boys and $4$ girls stand in a row so that no two girls are adjacent?</div>
+<details><summary>Show solution</summary><div class="solution">First arrange the $4$ boys: $4! = 24$ ways. This creates $5$ gaps (including the ends) $\_\,B\,\_\,B\,\_\,B\,\_\,B\,\_$ into which girls may be placed, at most one girl per gap. Choose and fill $4$ of the $5$ gaps with the girls:
+$${}^{5}P_{4} = 5 \times 4 \times 3 \times 2 = 120.$$
+Total:
+$$24 \times 120 = 2880.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 11</span><span class="badge marks">1 mark</span><span class="badge easy">easy</span></div>
+<div class="qbody">How many committees of $5$ can be formed from $12$ people?</div>
+<details><summary>Show solution</summary><div class="solution">Order does not matter:
+$$\binom{12}{5} = \frac{12!}{5!\,7!} = 792.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 12</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A committee of $4$ is chosen from $6$ men and $5$ women. How many committees contain at least one woman?</div>
+<details><summary>Show solution</summary><div class="solution">Use the complement. Total committees of $4$ from $11$ people:
+$$\binom{11}{4} = 330.$$
+Committees with no women (all men) from the $6$ men:
+$$\binom{6}{4} = 15.$$
+At least one woman:
+$$330 - 15 = 315.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 13</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A delegation of $3$ men and $2$ women is selected from $7$ men and $5$ women. In how many ways can this be done?</div>
+<details><summary>Show solution</summary><div class="solution">Choose the men and women independently, then multiply:
+$$\binom{7}{3} \times \binom{5}{2} = 35 \times 10 = 350.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 14</span><span class="badge marks">1 mark</span><span class="badge easy">easy</span></div>
+<div class="qbody">At a party of $20$ people, everyone shakes hands with everyone else exactly once. How many handshakes occur?</div>
+<details><summary>Show solution</summary><div class="solution">Each handshake is a choice of $2$ people from $20$:
+$$\binom{20}{2} = \frac{20 \times 19}{2} = 190.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 15</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">How many diagonals does a convex $12$-sided polygon have?</div>
+<details><summary>Show solution</summary><div class="solution">Each pair of vertices determines a line segment; there are $\binom{12}{2} = 66$ such segments. Of these, $12$ are the sides of the polygon, leaving
+$$66 - 12 = 54 \text{ diagonals.}$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 16</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Use the pigeonhole principle to explain why, in any group of $13$ people, at least two must have been born in the same calendar month.</div>
+<details><summary>Show solution</summary><div class="solution">There are only $12$ possible birth months (the pigeonholes) and $13$ people (the pigeons). If each month contained at most one person, at most $12$ people could be accommodated. Since $13 &gt; 12$, by the pigeonhole principle at least one month must contain at least
+$$\left\lceil \frac{13}{12} \right\rceil = 2$$
+people. Hence at least two people share a birth month.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 17</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Prove that among any $5$ integers, there exist two whose difference is divisible by $4$.</div>
+<details><summary>Show solution</summary><div class="solution">Every integer leaves a remainder of $0, 1, 2$ or $3$ on division by $4$; these are the $4$ residue classes (pigeonholes). With $5$ integers (pigeons) distributed among $4$ classes, the pigeonhole principle guarantees that at least two integers, say $a$ and $b$, lie in the same class, i.e. $a \equiv b \pmod{4}$. Then
+$$a - b \equiv 0 \pmod{4},$$
+so their difference is divisible by $4$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 18</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A token moves only right ($R$) or up ($U$) along grid lines from $(0,0)$ to $(5,3)$. How many distinct shortest paths are there?</div>
+<details><summary>Show solution</summary><div class="solution">Every shortest path is a sequence of exactly $5$ $R$-steps and $3$ $U$-steps, a total of $8$ steps. The number of distinct arrangements is
+$$\frac{8!}{5!\,3!} = \binom{8}{3} = 56.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 19</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">In how many ways can $3$ Maths, $4$ Physics and $2$ Chemistry books be arranged on a shelf if books of the same subject must be kept together?</div>
+<details><summary>Show solution</summary><div class="solution">Treat each subject as a block. The $3$ blocks can be ordered in $3! = 6$ ways. Within the blocks the books can be arranged in $3!$, $4!$ and $2!$ ways respectively:
+$$3! \times 3! \times 4! \times 2! = 6 \times 6 \times 24 \times 2 = 1728.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 20</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">How many $4$-digit even numbers with all digits distinct can be formed using the digits $1,2,3,4,5,6$?</div>
+<details><summary>Show solution</summary><div class="solution">For the number to be even, the units digit must be $2, 4$ or $6$: that is $3$ choices. The remaining $3$ positions are filled from the remaining $5$ digits (order matters):
+$${}^{5}P_{3} = 5 \times 4 \times 3 = 60.$$
+Total:
+$$3 \times 60 = 180.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 21</span><span class="badge marks">1 mark</span><span class="badge easy">easy</span></div>
+<div class="qbody">How many subsets (including the empty set and the whole set) does a set of $8$ elements have?</div>
+<details><summary>Show solution</summary><div class="solution">Each element is either in a subset or not: $2$ independent choices per element over $8$ elements:
+$$2^8 = 256.$$
+Equivalently $\displaystyle\sum_{k=0}^{8}\binom{8}{k} = 2^8 = 256$, summing over subsets of each size.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 22</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Seven people are seated around a circular table. In how many arrangements are two particular people, Priya and Quon, NOT seated next to each other?</div>
+<details><summary>Show solution</summary><div class="solution">Total circular arrangements:
+$$(7-1)! = 6! = 720.$$
+Arrangements with Priya and Quon together (block of $2$, giving $6$ units):
+$$(6-1)! \times 2! = 120 \times 2 = 240.$$
+Not together:
+$$720 - 240 = 480.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 23</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Use the binomial theorem to expand $(2x+3)^4$.</div>
+<details><summary>Show solution</summary><div class="solution">Using $(a+b)^4 = \sum_{k=0}^{4}\binom{4}{k}a^{4-k}b^{k}$ with $a = 2x$, $b = 3$:
+$$\binom{4}{0}(2x)^4 + \binom{4}{1}(2x)^3(3) + \binom{4}{2}(2x)^2(3)^2 + \binom{4}{3}(2x)(3)^3 + \binom{4}{4}(3)^4.$$
+Evaluating each term:
+$$16x^4 + 4(8x^3)(3) + 6(4x^2)(9) + 4(2x)(27) + 81 = 16x^4 + 96x^3 + 216x^2 + 216x + 81.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 24</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Write down and simplify the general term $T_{k+1}$ in the expansion of $\left(2x - \dfrac{1}{x^2}\right)^{10}$.</div>
+<details><summary>Show solution</summary><div class="solution">The general term is
+$$T_{k+1} = \binom{10}{k}(2x)^{10-k}\left(-\frac{1}{x^2}\right)^{k} = \binom{10}{k}\,2^{10-k}(-1)^{k}\,x^{10-k}\,x^{-2k}.$$
+Combining powers of $x$:
+$$T_{k+1} = \binom{10}{k}\,2^{10-k}\,(-1)^{k}\,x^{10-3k}, \qquad k = 0,1,\dots,10.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 25</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the term containing $x^4$ in the expansion of $(x+2)^9$.</div>
+<details><summary>Show solution</summary><div class="solution">The general term is
+$$T_{k+1} = \binom{9}{k}x^{9-k}(2)^{k}.$$
+Require $9-k = 4$, so $k = 5$:
+$$T_{6} = \binom{9}{5}x^{4}(2)^{5} = 126 \times 32\,x^4 = 4032x^4.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 26</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the coefficient of $x^5$ in the expansion of $(1+2x)^8$.</div>
+<details><summary>Show solution</summary><div class="solution">The general term is
+$$T_{k+1} = \binom{8}{k}(2x)^{k} = \binom{8}{k}2^{k}x^{k}.$$
+For $x^5$ take $k = 5$:
+$$\binom{8}{5}2^{5} = 56 \times 32 = 1792.$$
+The coefficient of $x^5$ is $1792$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 27</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the term independent of $x$ in the expansion of $\left(2x^2 - \dfrac{1}{x}\right)^{9}$.</div>
+<details><summary>Show solution</summary><div class="solution">The general term is
+$$T_{k+1} = \binom{9}{k}(2x^2)^{9-k}\left(-\frac{1}{x}\right)^{k} = \binom{9}{k}2^{9-k}(-1)^{k}x^{2(9-k)-k} = \binom{9}{k}2^{9-k}(-1)^{k}x^{18-3k}.$$
+The term is independent of $x$ when $18-3k = 0$, i.e. $k = 6$:
+$$T_{7} = \binom{9}{6}2^{3}(-1)^{6} = 84 \times 8 \times 1 = 672.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 28</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">What is the greatest coefficient in the expansion of $(1+x)^{10}$, and which term does it belong to?</div>
+<details><summary>Show solution</summary><div class="solution">The coefficients are the binomial coefficients $\binom{10}{k}$, which are largest at the middle value $k = \tfrac{10}{2} = 5$:
+$$\binom{10}{5} = \frac{10!}{5!\,5!} = 252.$$
+The greatest coefficient is $252$, occurring in the term $\binom{10}{5}x^5 = 252x^5$ (the $6$th term).</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 29</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Find the greatest term in the expansion of $(2+3x)^{9}$ when $x = 1$.</div>
+<details><summary>Show solution</summary><div class="solution">With $x=1$ the terms are $t_j = \binom{9}{j}2^{9-j}3^{j}$ for $j = 0,\dots,9$. Consider the ratio of consecutive terms:
+$$\frac{t_{j+1}}{t_{j}} = \frac{\binom{9}{j+1}}{\binom{9}{j}}\cdot\frac{3}{2} = \frac{9-j}{j+1}\cdot\frac{3}{2}.$$
+Setting this equal to $1$: $3(9-j) = 2(j+1)$, so $27-3j = 2j+2$, giving $j = 5$. Thus $t_6 = t_5$ and the terms increase up to $j=5$ then decrease, so the greatest (equal) terms are
+$$t_5 = \binom{9}{5}2^{4}3^{5} = 126 \times 16 \times 243 = 489\,888,$$
+$$t_6 = \binom{9}{6}2^{3}3^{6} = 84 \times 8 \times 729 = 489\,888.$$
+The greatest term is $489\,888$ (attained by the $6$th and $7$th terms).</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 30</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the middle term in the expansion of $\left(3x - \dfrac{2}{x}\right)^{8}$.</div>
+<details><summary>Show solution</summary><div class="solution">There are $9$ terms, so the single middle term is the $5$th, corresponding to $k = 4$:
+$$T_{5} = \binom{8}{4}(3x)^{4}\left(-\frac{2}{x}\right)^{4} = 70 \times 81x^4 \times \frac{16}{x^4}.$$
+Since $x^4 \times x^{-4} = 1$:
+$$T_{5} = 70 \times 81 \times 16 = 90\,720.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 31</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Find the sum of all the coefficients in the expansion of $(2x-3)^{6}$.</div>
+<details><summary>Show solution</summary><div class="solution">The sum of all coefficients is obtained by substituting $x = 1$:
+$$(2(1)-3)^{6} = (-1)^{6} = 1.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 32</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Starting from the binomial theorem for $(1+x)^n$, prove the identity $\displaystyle\sum_{k=0}^{n}\binom{n}{k} = 2^{n}$, and hence state its combinatorial meaning.</div>
+<details><summary>Show solution</summary><div class="solution">The binomial theorem gives
+$$(1+x)^{n} = \sum_{k=0}^{n}\binom{n}{k}x^{k}.$$
+Substituting $x = 1$:
+$$(1+1)^{n} = \sum_{k=0}^{n}\binom{n}{k}(1)^{k} \implies 2^{n} = \sum_{k=0}^{n}\binom{n}{k}.$$
+Combinatorially, $\binom{n}{k}$ counts the subsets of size $k$ of an $n$-element set, so the sum counts all subsets of every size; this equals $2^{n}$, the total number of subsets.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 33</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Prove Pascal's rule $\dbinom{n}{k} = \dbinom{n-1}{k-1} + \dbinom{n-1}{k}$ for integers $1 \le k \le n-1$.</div>
+<details><summary>Show solution</summary><div class="solution">Work from the right-hand side using $\binom{m}{r} = \dfrac{m!}{r!(m-r)!}$:
+$$\binom{n-1}{k-1} + \binom{n-1}{k} = \frac{(n-1)!}{(k-1)!(n-k)!} + \frac{(n-1)!}{k!(n-1-k)!}.$$
+Take a common denominator $k!(n-k)!$ by multiplying the first fraction by $\tfrac{k}{k}$ and the second by $\tfrac{n-k}{n-k}$:
+$$= \frac{k\,(n-1)! + (n-k)\,(n-1)!}{k!(n-k)!} = \frac{(n-1)!\,(k + n - k)}{k!(n-k)!} = \frac{n \cdot (n-1)!}{k!(n-k)!} = \frac{n!}{k!(n-k)!} = \binom{n}{k}.$$
+Hence the identity holds. (Combinatorially: choosing $k$ from $n$ objects either includes a fixed object, $\binom{n-1}{k-1}$ ways, or excludes it, $\binom{n-1}{k}$ ways.)</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 34</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">In the expansion of $(1+x)^n$ the coefficients of $x^4$ and $x^5$ are equal. Find $n$.</div>
+<details><summary>Show solution</summary><div class="solution">The coefficients are $\binom{n}{4}$ and $\binom{n}{5}$. Setting them equal and using $\binom{n}{k}=\binom{n}{n-k}$, equality of $\binom{n}{4}$ and $\binom{n}{5}$ (with $4 \ne 5$) requires
+$$4 + 5 = n \implies n = 9.$$
+Check: $\binom{9}{4} = 126 = \binom{9}{5}$. So $n = 9$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 35</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Find the coefficient of $x^2$ in the expansion of $(1+x)^6(1-x)^4$.</div>
+<details><summary>Show solution</summary><div class="solution">Expand each factor up to $x^2$:
+$$(1+x)^6 = 1 + 6x + 15x^2 + \cdots, \qquad (1-x)^4 = 1 - 4x + 6x^2 - \cdots.$$
+The $x^2$ term of the product comes from the pairings $(x^0)(x^2)$, $(x^1)(x^1)$, $(x^2)(x^0)$:
+$$\underbrace{1 \times 6}_{x^0\cdot x^2} + \underbrace{6 \times (-4)}_{x^1\cdot x^1} + \underbrace{15 \times 1}_{x^2\cdot x^0} = 6 - 24 + 15 = -3.$$
+The coefficient of $x^2$ is $-3$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 36</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Three consecutive coefficients in the expansion of $(1+x)^n$ are in the ratio $1:2:3$. Find $n$ and the position of these coefficients.</div>
+<details><summary>Show solution</summary><div class="solution">Let the coefficients be $\binom{n}{r-1}:\binom{n}{r}:\binom{n}{r+1} = 1:2:3$. Then
+$$\frac{\binom{n}{r}}{\binom{n}{r-1}} = \frac{n-r+1}{r} = 2 \implies n+1 = 3r, \tag{1}$$
+$$\frac{\binom{n}{r+1}}{\binom{n}{r}} = \frac{n-r}{r+1} = \frac{3}{2} \implies 2(n-r) = 3(r+1) \implies 2n = 5r+3. \tag{2}$$
+From (1), $n = 3r-1$. Substitute into (2): $2(3r-1) = 5r+3 \Rightarrow 6r-2 = 5r+3 \Rightarrow r = 5$, hence $n = 14$. The coefficients are $\binom{14}{4}, \binom{14}{5}, \binom{14}{6} = 1001, 2002, 3003$, which are indeed in ratio $1:2:3$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 37</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A random variable $X$ follows a binomial distribution with $n = 8$ trials and probability of success $p = 0.25$. Find $P(X = 2)$, correct to $4$ decimal places.</div>
+<details><summary>Show solution</summary><div class="solution">Using $P(X=k) = \binom{n}{k}p^{k}(1-p)^{n-k}$ with $n=8$, $p=0.25$, $k=2$:
+$$P(X=2) = \binom{8}{2}(0.25)^{2}(0.75)^{6} = 28 \times 0.0625 \times 0.177978\ldots$$
+$$= 28 \times 0.0111237 \approx 0.3115.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 38</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A fair die is rolled $4$ times. Find the probability of obtaining at least one six.</div>
+<details><summary>Show solution</summary><div class="solution">Let $X$ be the number of sixes; $X \sim B(4, \tfrac{1}{6})$. Use the complement:
+$$P(X \ge 1) = 1 - P(X = 0) = 1 - \left(\frac{5}{6}\right)^{4} = 1 - \frac{625}{1296} = \frac{671}{1296} \approx 0.5177.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 39</span><span class="badge marks">2 marks</span><span class="badge easy">easy</span></div>
+<div class="qbody">A fair coin is tossed $10$ times. Find the probability of obtaining exactly $6$ heads.</div>
+<details><summary>Show solution</summary><div class="solution">Let $X \sim B(10, 0.5)$. Then
+$$P(X = 6) = \binom{10}{6}(0.5)^{6}(0.5)^{4} = \binom{10}{6}(0.5)^{10} = \frac{210}{1024} \approx 0.2051.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 40</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">Let $X \sim B(5, 0.4)$. Find $P(X \le 1)$.</div>
+<details><summary>Show solution</summary><div class="solution">$P(X \le 1) = P(X=0) + P(X=1)$.
+$$P(X=0) = (0.6)^{5} = 0.07776,$$
+$$P(X=1) = \binom{5}{1}(0.4)(0.6)^{4} = 5 \times 0.4 \times 0.1296 = 0.2592.$$
+Adding:
+$$P(X \le 1) = 0.07776 + 0.2592 = 0.33696 \approx 0.3370.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 41</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">The probability that a manufactured chip is faulty is $0.1$. In a batch of $20$ chips (assumed independent), find the probability that at least $2$ are faulty. Give your answer to $4$ decimal places.</div>
+<details><summary>Show solution</summary><div class="solution">Let $X \sim B(20, 0.1)$. Using the complement,
+$$P(X \ge 2) = 1 - P(X=0) - P(X=1).$$
+$$P(X=0) = (0.9)^{20} \approx 0.121577,$$
+$$P(X=1) = \binom{20}{1}(0.1)(0.9)^{19} = 20 \times 0.1 \times 0.135085 \approx 0.270170.$$
+Hence
+$$P(X \ge 2) = 1 - 0.121577 - 0.270170 \approx 0.6083.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 42</span><span class="badge marks">1 mark</span><span class="badge easy">easy</span></div>
+<div class="qbody">A binomial random variable is $X \sim B(50, 0.3)$. State its mean.</div>
+<details><summary>Show solution</summary><div class="solution">For a binomial distribution the mean is $\mu = np$:
+$$\mu = 50 \times 0.3 = 15.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 43</span><span class="badge marks">2 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">For $X \sim B(200, 0.25)$, find the variance and standard deviation of $X$.</div>
+<details><summary>Show solution</summary><div class="solution">Variance $= np(1-p)$:
+$$\operatorname{Var}(X) = 200 \times 0.25 \times 0.75 = 37.5.$$
+Standard deviation:
+$$\sigma = \sqrt{37.5} \approx 6.12.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 44</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A binomial random variable has mean $12$ and variance $4.8$. Find the number of trials $n$ and the probability of success $p$.</div>
+<details><summary>Show solution</summary><div class="solution">We have $np = 12$ and $np(1-p) = 4.8$. Dividing the second equation by the first:
+$$\frac{np(1-p)}{np} = \frac{4.8}{12} \implies 1-p = 0.4 \implies p = 0.6.$$
+Then $n = \dfrac{12}{p} = \dfrac{12}{0.6} = 20.$ So $n = 20$, $p = 0.6$.</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 45</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">For $X \sim B(6, p)$ it is given that $P(X = 2) = P(X = 3)$. Find $p$.</div>
+<details><summary>Show solution</summary><div class="solution">Write both probabilities and equate:
+$$\binom{6}{2}p^{2}(1-p)^{4} = \binom{6}{3}p^{3}(1-p)^{3}.$$
+With $\binom{6}{2}=15$, $\binom{6}{3}=20$, and dividing both sides by $p^{2}(1-p)^{3}$ (valid for $0&lt;p&lt;1$):
+$$15(1-p) = 20p \implies 15 = 35p \implies p = \frac{15}{35} = \frac{3}{7}.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 46</span><span class="badge marks">3 marks</span><span class="badge medium">medium</span></div>
+<div class="qbody">A factory's items are $4\%$ defective. A quality inspector selects $20$ items at random. Find the probability that at least one is defective, correct to $4$ decimal places.</div>
+<details><summary>Show solution</summary><div class="solution">Let $X \sim B(20, 0.04)$. Using the complement,
+$$P(X \ge 1) = 1 - P(X = 0) = 1 - (0.96)^{20}.$$
+Since $(0.96)^{20} \approx 0.4420$,
+$$P(X \ge 1) \approx 1 - 0.4420 = 0.5580.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 47</span><span class="badge marks">3 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">A fair coin is tossed $400$ times. Using the normal approximation to the binomial, estimate the probability of obtaining at least $210$ heads. (Use $P(Z \ge 1) \approx 0.1587$.)</div>
+<details><summary>Show solution</summary><div class="solution">Let $X \sim B(400, 0.5)$. Then
+$$\mu = np = 200, \qquad \sigma = \sqrt{np(1-p)} = \sqrt{400 \times 0.5 \times 0.5} = \sqrt{100} = 10.$$
+Approximating $X$ by a normal variable with these parameters and standardising at $210$:
+$$z = \frac{210 - 200}{10} = 1.$$
+Hence
+$$P(X \ge 210) \approx P(Z \ge 1) \approx 0.1587.$$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 48</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">Let $X \sim B(100, 0.2)$. Use the normal approximation to estimate $P(15 \le X \le 25)$. (Use $P(Z &lt; 1.25) \approx 0.8944$.)</div>
+<details><summary>Show solution</summary><div class="solution">The parameters are
+$$\mu = np = 100 \times 0.2 = 20, \qquad \sigma = \sqrt{np(1-p)} = \sqrt{100 \times 0.2 \times 0.8} = \sqrt{16} = 4.$$
+Standardise both endpoints:
+$$z_1 = \frac{15-20}{4} = -1.25, \qquad z_2 = \frac{25-20}{4} = 1.25.$$
+By symmetry of the standard normal curve,
+$$P(-1.25 \le Z \le 1.25) = 2P(Z &lt; 1.25) - 1 = 2(0.8944) - 1 = 0.7888.$$
+So $P(15 \le X \le 25) \approx 0.7888.$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 49</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">A student guesses randomly on a quiz of $10$ multiple-choice questions, each with $4$ options. Let $X$ be the number answered correctly. (a) State the expected number correct. (b) Find the probability of scoring at least $8$, to $6$ decimal places.</div>
+<details><summary>Show solution</summary><div class="solution">Here $X \sim B(10, 0.25)$.
+(a) Expected value: $E(X) = np = 10 \times 0.25 = 2.5.$
+(b) $P(X \ge 8) = P(8) + P(9) + P(10)$:
+$$P(8) = \binom{10}{8}(0.25)^{8}(0.75)^{2} = 45 \times \frac{1}{65536} \times 0.5625 \approx 0.000386,$$
+$$P(9) = \binom{10}{9}(0.25)^{9}(0.75) = 10 \times \frac{0.75}{262144} \approx 0.000029,$$
+$$P(10) = (0.25)^{10} = \frac{1}{1\,048\,576} \approx 0.000001.$$
+Adding: $P(X \ge 8) \approx 0.000386 + 0.000029 + 0.000001 = 0.000416.$</div></details></div>
+<div class="q"><div class="head"><span class="num">Question 50</span><span class="badge marks">4 marks</span><span class="badge hard">hard</span></div>
+<div class="qbody">A biased coin lands heads with probability $0.6$ and is tossed $150$ times. Using the normal approximation to the binomial, estimate the probability of obtaining more than $100$ heads. (Use $P(Z &gt; 1.67) \approx 0.0475$.)</div>
+<details><summary>Show solution</summary><div class="solution">Let $X \sim B(150, 0.6)$. Then
+$$\mu = np = 150 \times 0.6 = 90, \qquad \sigma = \sqrt{np(1-p)} = \sqrt{150 \times 0.6 \times 0.4} = \sqrt{36} = 6.$$
+Standardising at $100$:
+$$z = \frac{100 - 90}{6} = \frac{10}{6} \approx 1.67.$$
+Hence
+$$P(X &gt; 100) \approx P(Z &gt; 1.67) \approx 0.0475.$$</div></details></div></div>
+<footer>3U Maths &middot; Original NSW HSC Mathematics Extension 1 practice questions by Ghalib Ahmad. Not affiliated with or endorsed by NESA. Questions are original and exam-style, not reproductions of past papers.</footer>
+</body></html>

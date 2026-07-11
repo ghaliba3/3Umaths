@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "topic": "Combinatorics & Binomial",
+    "question": "A cafe builds a sandwich by choosing one of $4$ breads, one of $5$ fillings and one of $3$ sauces. How many different sandwiches are possible?",
+    "solution": "By the fundamental (multiplication) counting principle, independent choices multiply:\n$$4 \\times 5 \\times 3 = 60.$$\nThere are $60$ different sandwiches.",
+    "marks": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "topic": "Combinatorics & Binomial",
+    "question": "A number plate consists of $3$ letters (A--Z) followed by $3$ digits (0--9). Letters and digits may repeat. How many distinct plates are possible?",
+    "solution": "Each of the $3$ letter positions has $26$ choices and each of the $3$ digit positions has $10$ choices:\n$$26^3 \\times 10^3 = 17\\,576 \\times 1000 = 17\\,576\\,000.$$\nThere are $17\\,576\\,000$ possible plates.",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "topic": "Combinatorics & Binomial",
+    "question": "In a race of $7$ runners with no dead heats, in how many ways can the gold, silver and bronze medals be awarded?",
+    "solution": "Order matters, so this is a permutation of $3$ from $7$:\n$${}^{7}P_{3} = 7 \\times 6 \\times 5 = 210.$$\nThere are $210$ ways.",
+    "marks": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "topic": "Combinatorics & Binomial",
+    "question": "How many ways are there to choose a team of $4$ players from a squad of $10$?",
+    "solution": "Order does not matter, so this is a combination:\n$$\\binom{10}{4} = \\frac{10!}{4!\\,6!} = \\frac{10 \\times 9 \\times 8 \\times 7}{4 \\times 3 \\times 2 \\times 1} = 210.$$\nThere are $210$ possible teams.",
+    "marks": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 5,
+    "topic": "Combinatorics & Binomial",
+    "question": "How many arrangements are there of all the letters of the word $\\text{NUMBERS}$?",
+    "solution": "The word has $7$ distinct letters, so the number of arrangements is\n$$7! = 5040.$$",
+    "marks": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 6,
+    "topic": "Combinatorics & Binomial",
+    "question": "How many distinct arrangements are there of all the letters of the word $\\text{STATISTICS}$?",
+    "solution": "There are $10$ letters, with repeats S$\\,(3)$, T$\\,(3)$, I$\\,(2)$, and A, C once each. Dividing by the factorials of the repeats:\n$$\\frac{10!}{3!\\,3!\\,2!} = \\frac{3\\,628\\,800}{6 \\times 6 \\times 2} = \\frac{3\\,628\\,800}{72} = 50\\,400.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 7,
+    "topic": "Combinatorics & Binomial",
+    "question": "In how many ways can $8$ people be seated around a circular table, where only relative position matters?",
+    "solution": "Fixing one person to remove rotational equivalence, the remaining $7$ are arranged in\n$$(8-1)! = 7! = 5040 \\text{ ways.}$$",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 8,
+    "topic": "Combinatorics & Binomial",
+    "question": "Six people sit around a circular table. In how many arrangements do two particular people, Ann and Bob, sit next to each other?",
+    "solution": "Treat Ann and Bob as a single block, giving $5$ units around the table:\n$$(5-1)! = 4! = 24 \\text{ arrangements of the units.}$$\nAnn and Bob can be ordered within the block in $2!$ ways, so\n$$24 \\times 2 = 48.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9,
+    "topic": "Combinatorics & Binomial",
+    "question": "In how many ways can $5$ boys and $3$ girls be arranged in a row so that all $3$ girls stand together?",
+    "solution": "Treat the $3$ girls as one block, giving $6$ units ($5$ boys $+ 1$ block) to arrange in a row:\n$$6! = 720.$$\nThe girls can be arranged within the block in $3! = 6$ ways, so\n$$720 \\times 6 = 4320.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10,
+    "topic": "Combinatorics & Binomial",
+    "question": "In how many ways can $4$ boys and $4$ girls stand in a row so that no two girls are adjacent?",
+    "solution": "First arrange the $4$ boys: $4! = 24$ ways. This creates $5$ gaps (including the ends) $\\_\\,B\\,\\_\\,B\\,\\_\\,B\\,\\_\\,B\\,\\_$ into which girls may be placed, at most one girl per gap. Choose and fill $4$ of the $5$ gaps with the girls:\n$${}^{5}P_{4} = 5 \\times 4 \\times 3 \\times 2 = 120.$$\nTotal:\n$$24 \\times 120 = 2880.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 11,
+    "topic": "Combinatorics & Binomial",
+    "question": "How many committees of $5$ can be formed from $12$ people?",
+    "solution": "Order does not matter:\n$$\\binom{12}{5} = \\frac{12!}{5!\\,7!} = 792.$$",
+    "marks": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 12,
+    "topic": "Combinatorics & Binomial",
+    "question": "A committee of $4$ is chosen from $6$ men and $5$ women. How many committees contain at least one woman?",
+    "solution": "Use the complement. Total committees of $4$ from $11$ people:\n$$\\binom{11}{4} = 330.$$\nCommittees with no women (all men) from the $6$ men:\n$$\\binom{6}{4} = 15.$$\nAt least one woman:\n$$330 - 15 = 315.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 13,
+    "topic": "Combinatorics & Binomial",
+    "question": "A delegation of $3$ men and $2$ women is selected from $7$ men and $5$ women. In how many ways can this be done?",
+    "solution": "Choose the men and women independently, then multiply:\n$$\\binom{7}{3} \\times \\binom{5}{2} = 35 \\times 10 = 350.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 14,
+    "topic": "Combinatorics & Binomial",
+    "question": "At a party of $20$ people, everyone shakes hands with everyone else exactly once. How many handshakes occur?",
+    "solution": "Each handshake is a choice of $2$ people from $20$:\n$$\\binom{20}{2} = \\frac{20 \\times 19}{2} = 190.$$",
+    "marks": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 15,
+    "topic": "Combinatorics & Binomial",
+    "question": "How many diagonals does a convex $12$-sided polygon have?",
+    "solution": "Each pair of vertices determines a line segment; there are $\\binom{12}{2} = 66$ such segments. Of these, $12$ are the sides of the polygon, leaving\n$$66 - 12 = 54 \\text{ diagonals.}$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 16,
+    "topic": "Combinatorics & Binomial",
+    "question": "Use the pigeonhole principle to explain why, in any group of $13$ people, at least two must have been born in the same calendar month.",
+    "solution": "There are only $12$ possible birth months (the pigeonholes) and $13$ people (the pigeons). If each month contained at most one person, at most $12$ people could be accommodated. Since $13 > 12$, by the pigeonhole principle at least one month must contain at least\n$$\\left\\lceil \\frac{13}{12} \\right\\rceil = 2$$\npeople. Hence at least two people share a birth month.",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 17,
+    "topic": "Combinatorics & Binomial",
+    "question": "Prove that among any $5$ integers, there exist two whose difference is divisible by $4$.",
+    "solution": "Every integer leaves a remainder of $0, 1, 2$ or $3$ on division by $4$; these are the $4$ residue classes (pigeonholes). With $5$ integers (pigeons) distributed among $4$ classes, the pigeonhole principle guarantees that at least two integers, say $a$ and $b$, lie in the same class, i.e. $a \\equiv b \\pmod{4}$. Then\n$$a - b \\equiv 0 \\pmod{4},$$\nso their difference is divisible by $4$.",
+    "marks": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 18,
+    "topic": "Combinatorics & Binomial",
+    "question": "A token moves only right ($R$) or up ($U$) along grid lines from $(0,0)$ to $(5,3)$. How many distinct shortest paths are there?",
+    "solution": "Every shortest path is a sequence of exactly $5$ $R$-steps and $3$ $U$-steps, a total of $8$ steps. The number of distinct arrangements is\n$$\\frac{8!}{5!\\,3!} = \\binom{8}{3} = 56.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 19,
+    "topic": "Combinatorics & Binomial",
+    "question": "In how many ways can $3$ Maths, $4$ Physics and $2$ Chemistry books be arranged on a shelf if books of the same subject must be kept together?",
+    "solution": "Treat each subject as a block. The $3$ blocks can be ordered in $3! = 6$ ways. Within the blocks the books can be arranged in $3!$, $4!$ and $2!$ ways respectively:\n$$3! \\times 3! \\times 4! \\times 2! = 6 \\times 6 \\times 24 \\times 2 = 1728.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 20,
+    "topic": "Combinatorics & Binomial",
+    "question": "How many $4$-digit even numbers with all digits distinct can be formed using the digits $1,2,3,4,5,6$?",
+    "solution": "For the number to be even, the units digit must be $2, 4$ or $6$: that is $3$ choices. The remaining $3$ positions are filled from the remaining $5$ digits (order matters):\n$${}^{5}P_{3} = 5 \\times 4 \\times 3 = 60.$$\nTotal:\n$$3 \\times 60 = 180.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 21,
+    "topic": "Combinatorics & Binomial",
+    "question": "How many subsets (including the empty set and the whole set) does a set of $8$ elements have?",
+    "solution": "Each element is either in a subset or not: $2$ independent choices per element over $8$ elements:\n$$2^8 = 256.$$\nEquivalently $\\displaystyle\\sum_{k=0}^{8}\\binom{8}{k} = 2^8 = 256$, summing over subsets of each size.",
+    "marks": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 22,
+    "topic": "Combinatorics & Binomial",
+    "question": "Seven people are seated around a circular table. In how many arrangements are two particular people, Priya and Quon, NOT seated next to each other?",
+    "solution": "Total circular arrangements:\n$$(7-1)! = 6! = 720.$$\nArrangements with Priya and Quon together (block of $2$, giving $6$ units):\n$$(6-1)! \\times 2! = 120 \\times 2 = 240.$$\nNot together:\n$$720 - 240 = 480.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 23,
+    "topic": "Combinatorics & Binomial",
+    "question": "Use the binomial theorem to expand $(2x+3)^4$.",
+    "solution": "Using $(a+b)^4 = \\sum_{k=0}^{4}\\binom{4}{k}a^{4-k}b^{k}$ with $a = 2x$, $b = 3$:\n$$\\binom{4}{0}(2x)^4 + \\binom{4}{1}(2x)^3(3) + \\binom{4}{2}(2x)^2(3)^2 + \\binom{4}{3}(2x)(3)^3 + \\binom{4}{4}(3)^4.$$\nEvaluating each term:\n$$16x^4 + 4(8x^3)(3) + 6(4x^2)(9) + 4(2x)(27) + 81 = 16x^4 + 96x^3 + 216x^2 + 216x + 81.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 24,
+    "topic": "Combinatorics & Binomial",
+    "question": "Write down and simplify the general term $T_{k+1}$ in the expansion of $\\left(2x - \\dfrac{1}{x^2}\\right)^{10}$.",
+    "solution": "The general term is\n$$T_{k+1} = \\binom{10}{k}(2x)^{10-k}\\left(-\\frac{1}{x^2}\\right)^{k} = \\binom{10}{k}\\,2^{10-k}(-1)^{k}\\,x^{10-k}\\,x^{-2k}.$$\nCombining powers of $x$:\n$$T_{k+1} = \\binom{10}{k}\\,2^{10-k}\\,(-1)^{k}\\,x^{10-3k}, \\qquad k = 0,1,\\dots,10.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 25,
+    "topic": "Combinatorics & Binomial",
+    "question": "Find the term containing $x^4$ in the expansion of $(x+2)^9$.",
+    "solution": "The general term is\n$$T_{k+1} = \\binom{9}{k}x^{9-k}(2)^{k}.$$\nRequire $9-k = 4$, so $k = 5$:\n$$T_{6} = \\binom{9}{5}x^{4}(2)^{5} = 126 \\times 32\\,x^4 = 4032x^4.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 26,
+    "topic": "Combinatorics & Binomial",
+    "question": "Find the coefficient of $x^5$ in the expansion of $(1+2x)^8$.",
+    "solution": "The general term is\n$$T_{k+1} = \\binom{8}{k}(2x)^{k} = \\binom{8}{k}2^{k}x^{k}.$$\nFor $x^5$ take $k = 5$:\n$$\\binom{8}{5}2^{5} = 56 \\times 32 = 1792.$$\nThe coefficient of $x^5$ is $1792$.",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 27,
+    "topic": "Combinatorics & Binomial",
+    "question": "Find the term independent of $x$ in the expansion of $\\left(2x^2 - \\dfrac{1}{x}\\right)^{9}$.",
+    "solution": "The general term is\n$$T_{k+1} = \\binom{9}{k}(2x^2)^{9-k}\\left(-\\frac{1}{x}\\right)^{k} = \\binom{9}{k}2^{9-k}(-1)^{k}x^{2(9-k)-k} = \\binom{9}{k}2^{9-k}(-1)^{k}x^{18-3k}.$$\nThe term is independent of $x$ when $18-3k = 0$, i.e. $k = 6$:\n$$T_{7} = \\binom{9}{6}2^{3}(-1)^{6} = 84 \\times 8 \\times 1 = 672.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 28,
+    "topic": "Combinatorics & Binomial",
+    "question": "What is the greatest coefficient in the expansion of $(1+x)^{10}$, and which term does it belong to?",
+    "solution": "The coefficients are the binomial coefficients $\\binom{10}{k}$, which are largest at the middle value $k = \\tfrac{10}{2} = 5$:\n$$\\binom{10}{5} = \\frac{10!}{5!\\,5!} = 252.$$\nThe greatest coefficient is $252$, occurring in the term $\\binom{10}{5}x^5 = 252x^5$ (the $6$th term).",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 29,
+    "topic": "Combinatorics & Binomial",
+    "question": "Find the greatest term in the expansion of $(2+3x)^{9}$ when $x = 1$.",
+    "solution": "With $x=1$ the terms are $t_j = \\binom{9}{j}2^{9-j}3^{j}$ for $j = 0,\\dots,9$. Consider the ratio of consecutive terms:\n$$\\frac{t_{j+1}}{t_{j}} = \\frac{\\binom{9}{j+1}}{\\binom{9}{j}}\\cdot\\frac{3}{2} = \\frac{9-j}{j+1}\\cdot\\frac{3}{2}.$$\nSetting this equal to $1$: $3(9-j) = 2(j+1)$, so $27-3j = 2j+2$, giving $j = 5$. Thus $t_6 = t_5$ and the terms increase up to $j=5$ then decrease, so the greatest (equal) terms are\n$$t_5 = \\binom{9}{5}2^{4}3^{5} = 126 \\times 16 \\times 243 = 489\\,888,$$\n$$t_6 = \\binom{9}{6}2^{3}3^{6} = 84 \\times 8 \\times 729 = 489\\,888.$$\nThe greatest term is $489\\,888$ (attained by the $6$th and $7$th terms).",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 30,
+    "topic": "Combinatorics & Binomial",
+    "question": "Find the middle term in the expansion of $\\left(3x - \\dfrac{2}{x}\\right)^{8}$.",
+    "solution": "There are $9$ terms, so the single middle term is the $5$th, corresponding to $k = 4$:\n$$T_{5} = \\binom{8}{4}(3x)^{4}\\left(-\\frac{2}{x}\\right)^{4} = 70 \\times 81x^4 \\times \\frac{16}{x^4}.$$\nSince $x^4 \\times x^{-4} = 1$:\n$$T_{5} = 70 \\times 81 \\times 16 = 90\\,720.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 31,
+    "topic": "Combinatorics & Binomial",
+    "question": "Find the sum of all the coefficients in the expansion of $(2x-3)^{6}$.",
+    "solution": "The sum of all coefficients is obtained by substituting $x = 1$:\n$$(2(1)-3)^{6} = (-1)^{6} = 1.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 32,
+    "topic": "Combinatorics & Binomial",
+    "question": "Starting from the binomial theorem for $(1+x)^n$, prove the identity $\\displaystyle\\sum_{k=0}^{n}\\binom{n}{k} = 2^{n}$, and hence state its combinatorial meaning.",
+    "solution": "The binomial theorem gives\n$$(1+x)^{n} = \\sum_{k=0}^{n}\\binom{n}{k}x^{k}.$$\nSubstituting $x = 1$:\n$$(1+1)^{n} = \\sum_{k=0}^{n}\\binom{n}{k}(1)^{k} \\implies 2^{n} = \\sum_{k=0}^{n}\\binom{n}{k}.$$\nCombinatorially, $\\binom{n}{k}$ counts the subsets of size $k$ of an $n$-element set, so the sum counts all subsets of every size; this equals $2^{n}$, the total number of subsets.",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 33,
+    "topic": "Combinatorics & Binomial",
+    "question": "Prove Pascal's rule $\\dbinom{n}{k} = \\dbinom{n-1}{k-1} + \\dbinom{n-1}{k}$ for integers $1 \\le k \\le n-1$.",
+    "solution": "Work from the right-hand side using $\\binom{m}{r} = \\dfrac{m!}{r!(m-r)!}$:\n$$\\binom{n-1}{k-1} + \\binom{n-1}{k} = \\frac{(n-1)!}{(k-1)!(n-k)!} + \\frac{(n-1)!}{k!(n-1-k)!}.$$\nTake a common denominator $k!(n-k)!$ by multiplying the first fraction by $\\tfrac{k}{k}$ and the second by $\\tfrac{n-k}{n-k}$:\n$$= \\frac{k\\,(n-1)! + (n-k)\\,(n-1)!}{k!(n-k)!} = \\frac{(n-1)!\\,(k + n - k)}{k!(n-k)!} = \\frac{n \\cdot (n-1)!}{k!(n-k)!} = \\frac{n!}{k!(n-k)!} = \\binom{n}{k}.$$\nHence the identity holds. (Combinatorially: choosing $k$ from $n$ objects either includes a fixed object, $\\binom{n-1}{k-1}$ ways, or excludes it, $\\binom{n-1}{k}$ ways.)",
+    "marks": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 34,
+    "topic": "Combinatorics & Binomial",
+    "question": "In the expansion of $(1+x)^n$ the coefficients of $x^4$ and $x^5$ are equal. Find $n$.",
+    "solution": "The coefficients are $\\binom{n}{4}$ and $\\binom{n}{5}$. Setting them equal and using $\\binom{n}{k}=\\binom{n}{n-k}$, equality of $\\binom{n}{4}$ and $\\binom{n}{5}$ (with $4 \\ne 5$) requires\n$$4 + 5 = n \\implies n = 9.$$\nCheck: $\\binom{9}{4} = 126 = \\binom{9}{5}$. So $n = 9$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 35,
+    "topic": "Combinatorics & Binomial",
+    "question": "Find the coefficient of $x^2$ in the expansion of $(1+x)^6(1-x)^4$.",
+    "solution": "Expand each factor up to $x^2$:\n$$(1+x)^6 = 1 + 6x + 15x^2 + \\cdots, \\qquad (1-x)^4 = 1 - 4x + 6x^2 - \\cdots.$$\nThe $x^2$ term of the product comes from the pairings $(x^0)(x^2)$, $(x^1)(x^1)$, $(x^2)(x^0)$:\n$$\\underbrace{1 \\times 6}_{x^0\\cdot x^2} + \\underbrace{6 \\times (-4)}_{x^1\\cdot x^1} + \\underbrace{15 \\times 1}_{x^2\\cdot x^0} = 6 - 24 + 15 = -3.$$\nThe coefficient of $x^2$ is $-3$.",
+    "marks": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 36,
+    "topic": "Combinatorics & Binomial",
+    "question": "Three consecutive coefficients in the expansion of $(1+x)^n$ are in the ratio $1:2:3$. Find $n$ and the position of these coefficients.",
+    "solution": "Let the coefficients be $\\binom{n}{r-1}:\\binom{n}{r}:\\binom{n}{r+1} = 1:2:3$. Then\n$$\\frac{\\binom{n}{r}}{\\binom{n}{r-1}} = \\frac{n-r+1}{r} = 2 \\implies n+1 = 3r, \\tag{1}$$\n$$\\frac{\\binom{n}{r+1}}{\\binom{n}{r}} = \\frac{n-r}{r+1} = \\frac{3}{2} \\implies 2(n-r) = 3(r+1) \\implies 2n = 5r+3. \\tag{2}$$\nFrom (1), $n = 3r-1$. Substitute into (2): $2(3r-1) = 5r+3 \\Rightarrow 6r-2 = 5r+3 \\Rightarrow r = 5$, hence $n = 14$. The coefficients are $\\binom{14}{4}, \\binom{14}{5}, \\binom{14}{6} = 1001, 2002, 3003$, which are indeed in ratio $1:2:3$.",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 37,
+    "topic": "Combinatorics & Binomial",
+    "question": "A random variable $X$ follows a binomial distribution with $n = 8$ trials and probability of success $p = 0.25$. Find $P(X = 2)$, correct to $4$ decimal places.",
+    "solution": "Using $P(X=k) = \\binom{n}{k}p^{k}(1-p)^{n-k}$ with $n=8$, $p=0.25$, $k=2$:\n$$P(X=2) = \\binom{8}{2}(0.25)^{2}(0.75)^{6} = 28 \\times 0.0625 \\times 0.177978\\ldots$$\n$$= 28 \\times 0.0111237 \\approx 0.3115.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 38,
+    "topic": "Combinatorics & Binomial",
+    "question": "A fair die is rolled $4$ times. Find the probability of obtaining at least one six.",
+    "solution": "Let $X$ be the number of sixes; $X \\sim B(4, \\tfrac{1}{6})$. Use the complement:\n$$P(X \\ge 1) = 1 - P(X = 0) = 1 - \\left(\\frac{5}{6}\\right)^{4} = 1 - \\frac{625}{1296} = \\frac{671}{1296} \\approx 0.5177.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 39,
+    "topic": "Combinatorics & Binomial",
+    "question": "A fair coin is tossed $10$ times. Find the probability of obtaining exactly $6$ heads.",
+    "solution": "Let $X \\sim B(10, 0.5)$. Then\n$$P(X = 6) = \\binom{10}{6}(0.5)^{6}(0.5)^{4} = \\binom{10}{6}(0.5)^{10} = \\frac{210}{1024} \\approx 0.2051.$$",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 40,
+    "topic": "Combinatorics & Binomial",
+    "question": "Let $X \\sim B(5, 0.4)$. Find $P(X \\le 1)$.",
+    "solution": "$P(X \\le 1) = P(X=0) + P(X=1)$.\n$$P(X=0) = (0.6)^{5} = 0.07776,$$\n$$P(X=1) = \\binom{5}{1}(0.4)(0.6)^{4} = 5 \\times 0.4 \\times 0.1296 = 0.2592.$$\nAdding:\n$$P(X \\le 1) = 0.07776 + 0.2592 = 0.33696 \\approx 0.3370.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 41,
+    "topic": "Combinatorics & Binomial",
+    "question": "The probability that a manufactured chip is faulty is $0.1$. In a batch of $20$ chips (assumed independent), find the probability that at least $2$ are faulty. Give your answer to $4$ decimal places.",
+    "solution": "Let $X \\sim B(20, 0.1)$. Using the complement,\n$$P(X \\ge 2) = 1 - P(X=0) - P(X=1).$$\n$$P(X=0) = (0.9)^{20} \\approx 0.121577,$$\n$$P(X=1) = \\binom{20}{1}(0.1)(0.9)^{19} = 20 \\times 0.1 \\times 0.135085 \\approx 0.270170.$$\nHence\n$$P(X \\ge 2) = 1 - 0.121577 - 0.270170 \\approx 0.6083.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 42,
+    "topic": "Combinatorics & Binomial",
+    "question": "A binomial random variable is $X \\sim B(50, 0.3)$. State its mean.",
+    "solution": "For a binomial distribution the mean is $\\mu = np$:\n$$\\mu = 50 \\times 0.3 = 15.$$",
+    "marks": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 43,
+    "topic": "Combinatorics & Binomial",
+    "question": "For $X \\sim B(200, 0.25)$, find the variance and standard deviation of $X$.",
+    "solution": "Variance $= np(1-p)$:\n$$\\operatorname{Var}(X) = 200 \\times 0.25 \\times 0.75 = 37.5.$$\nStandard deviation:\n$$\\sigma = \\sqrt{37.5} \\approx 6.12.$$",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 44,
+    "topic": "Combinatorics & Binomial",
+    "question": "A binomial random variable has mean $12$ and variance $4.8$. Find the number of trials $n$ and the probability of success $p$.",
+    "solution": "We have $np = 12$ and $np(1-p) = 4.8$. Dividing the second equation by the first:\n$$\\frac{np(1-p)}{np} = \\frac{4.8}{12} \\implies 1-p = 0.4 \\implies p = 0.6.$$\nThen $n = \\dfrac{12}{p} = \\dfrac{12}{0.6} = 20.$ So $n = 20$, $p = 0.6$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 45,
+    "topic": "Combinatorics & Binomial",
+    "question": "For $X \\sim B(6, p)$ it is given that $P(X = 2) = P(X = 3)$. Find $p$.",
+    "solution": "Write both probabilities and equate:\n$$\\binom{6}{2}p^{2}(1-p)^{4} = \\binom{6}{3}p^{3}(1-p)^{3}.$$\nWith $\\binom{6}{2}=15$, $\\binom{6}{3}=20$, and dividing both sides by $p^{2}(1-p)^{3}$ (valid for $0<p<1$):\n$$15(1-p) = 20p \\implies 15 = 35p \\implies p = \\frac{15}{35} = \\frac{3}{7}.$$",
+    "marks": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 46,
+    "topic": "Combinatorics & Binomial",
+    "question": "A factory's items are $4\\%$ defective. A quality inspector selects $20$ items at random. Find the probability that at least one is defective, correct to $4$ decimal places.",
+    "solution": "Let $X \\sim B(20, 0.04)$. Using the complement,\n$$P(X \\ge 1) = 1 - P(X = 0) = 1 - (0.96)^{20}.$$\nSince $(0.96)^{20} \\approx 0.4420$,\n$$P(X \\ge 1) \\approx 1 - 0.4420 = 0.5580.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 47,
+    "topic": "Combinatorics & Binomial",
+    "question": "A fair coin is tossed $400$ times. Using the normal approximation to the binomial, estimate the probability of obtaining at least $210$ heads. (Use $P(Z \\ge 1) \\approx 0.1587$.)",
+    "solution": "Let $X \\sim B(400, 0.5)$. Then\n$$\\mu = np = 200, \\qquad \\sigma = \\sqrt{np(1-p)} = \\sqrt{400 \\times 0.5 \\times 0.5} = \\sqrt{100} = 10.$$\nApproximating $X$ by a normal variable with these parameters and standardising at $210$:\n$$z = \\frac{210 - 200}{10} = 1.$$\nHence\n$$P(X \\ge 210) \\approx P(Z \\ge 1) \\approx 0.1587.$$",
+    "marks": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 48,
+    "topic": "Combinatorics & Binomial",
+    "question": "Let $X \\sim B(100, 0.2)$. Use the normal approximation to estimate $P(15 \\le X \\le 25)$. (Use $P(Z < 1.25) \\approx 0.8944$.)",
+    "solution": "The parameters are\n$$\\mu = np = 100 \\times 0.2 = 20, \\qquad \\sigma = \\sqrt{np(1-p)} = \\sqrt{100 \\times 0.2 \\times 0.8} = \\sqrt{16} = 4.$$\nStandardise both endpoints:\n$$z_1 = \\frac{15-20}{4} = -1.25, \\qquad z_2 = \\frac{25-20}{4} = 1.25.$$\nBy symmetry of the standard normal curve,\n$$P(-1.25 \\le Z \\le 1.25) = 2P(Z < 1.25) - 1 = 2(0.8944) - 1 = 0.7888.$$\nSo $P(15 \\le X \\le 25) \\approx 0.7888.$",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 49,
+    "topic": "Combinatorics & Binomial",
+    "question": "A student guesses randomly on a quiz of $10$ multiple-choice questions, each with $4$ options. Let $X$ be the number answered correctly. (a) State the expected number correct. (b) Find the probability of scoring at least $8$, to $6$ decimal places.",
+    "solution": "Here $X \\sim B(10, 0.25)$.\n(a) Expected value: $E(X) = np = 10 \\times 0.25 = 2.5.$\n(b) $P(X \\ge 8) = P(8) + P(9) + P(10)$:\n$$P(8) = \\binom{10}{8}(0.25)^{8}(0.75)^{2} = 45 \\times \\frac{1}{65536} \\times 0.5625 \\approx 0.000386,$$\n$$P(9) = \\binom{10}{9}(0.25)^{9}(0.75) = 10 \\times \\frac{0.75}{262144} \\approx 0.000029,$$\n$$P(10) = (0.25)^{10} = \\frac{1}{1\\,048\\,576} \\approx 0.000001.$$\nAdding: $P(X \\ge 8) \\approx 0.000386 + 0.000029 + 0.000001 = 0.000416.$",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 50,
+    "topic": "Combinatorics & Binomial",
+    "question": "A biased coin lands heads with probability $0.6$ and is tossed $150$ times. Using the normal approximation to the binomial, estimate the probability of obtaining more than $100$ heads. (Use $P(Z > 1.67) \\approx 0.0475$.)",
+    "solution": "Let $X \\sim B(150, 0.6)$. Then\n$$\\mu = np = 150 \\times 0.6 = 90, \\qquad \\sigma = \\sqrt{np(1-p)} = \\sqrt{150 \\times 0.6 \\times 0.4} = \\sqrt{36} = 6.$$\nStandardising at $100$:\n$$z = \\frac{100 - 90}{6} = \\frac{10}{6} \\approx 1.67.$$\nHence\n$$P(X > 100) \\approx P(Z > 1.67) \\approx 0.0475.$$",
+    "marks": 4,
+    "difficulty": "hard"
+  }
+]

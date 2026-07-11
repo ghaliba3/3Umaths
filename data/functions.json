@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $|2x-3|=7$.",
+    "solution": "The equation $|2x-3|=7$ splits into two cases.\n\n$2x-3=7 \\Rightarrow 2x=10 \\Rightarrow x=5$.\n\n$2x-3=-7 \\Rightarrow 2x=-4 \\Rightarrow x=-2$.\n\nTherefore $x=5$ or $x=-2$.",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $|x+4|=2x-1$.",
+    "solution": "Since the left side is non-negative, we need the right side $2x-1\\ge 0$, i.e. $x\\ge \\frac{1}{2}$.\n\nCase 1: $x+4=2x-1 \\Rightarrow 5=x$, so $x=5$. This satisfies $x\\ge\\frac12$, so it is valid.\n\nCase 2: $x+4=-(2x-1)=-2x+1 \\Rightarrow 3x=-3 \\Rightarrow x=-1$. This does not satisfy $x\\ge\\frac12$, so it is rejected.\n\nTherefore the only solution is $x=5$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 3,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $|2x-1|<5$.",
+    "solution": "The inequality $|2x-1|<5$ is equivalent to\n$$-5<2x-1<5.$$\nAdding $1$ throughout: $-4<2x<6$.\n\nDividing by $2$: $-2<x<3$.",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $|3x+2|\\ge 4$.",
+    "solution": "The inequality $|3x+2|\\ge 4$ holds when $3x+2\\ge 4$ or $3x+2\\le -4$.\n\n$3x+2\\ge 4 \\Rightarrow 3x\\ge 2 \\Rightarrow x\\ge \\frac{2}{3}$.\n\n$3x+2\\le -4 \\Rightarrow 3x\\le -6 \\Rightarrow x\\le -2$.\n\nTherefore $x\\le -2$ or $x\\ge \\frac{2}{3}$.",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 5,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $|x-2|<|x+4|$.",
+    "solution": "Since both sides are non-negative, square both sides:\n$$(x-2)^2<(x+4)^2.$$\nExpanding: $x^2-4x+4<x^2+8x+16$.\n\nCancelling $x^2$: $-4x+4<8x+16$, so $-12<12x$, giving $x>-1$.\n\nGeometrically this says the point $x$ is closer to $2$ than to $-4$, which occurs to the right of the midpoint $-1$. Therefore $x>-1$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 6,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $|x-1|+|x+2|=5$.",
+    "solution": "The critical points are $x=1$ and $x=-2$. Consider three regions.\n\nFor $x\\ge 1$: both expressions are non-negative, so $(x-1)+(x+2)=2x+1=5 \\Rightarrow x=2$, which satisfies $x\\ge 1$. Valid.\n\nFor $-2\\le x<1$: $(1-x)+(x+2)=3$, which can never equal $5$. No solution here.\n\nFor $x<-2$: $(1-x)+(-x-2)=-2x-1=5 \\Rightarrow -2x=6 \\Rightarrow x=-3$, which satisfies $x<-2$. Valid.\n\nTherefore $x=-3$ or $x=2$.",
+    "marks": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 7,
+    "topic": "Functions & Polynomials",
+    "question": "Sketch the graph of $y=|x^2-4|$, clearly showing the $x$-intercepts, the $y$-intercept and the coordinates of any turning points. State the range.",
+    "solution": "First consider $y=x^2-4$, an upward parabola with vertex $(0,-4)$ and $x$-intercepts $x=\\pm 2$.\n\nTaking the absolute value reflects the portion where $x^2-4<0$ (that is, $-2<x<2$) up above the $x$-axis.\n\nKey features of $y=|x^2-4|$:\n- $x$-intercepts at $x=-2$ and $x=2$ (where the graph touches the axis with sharp corners).\n- $y$-intercept: $|0-4|=4$, so $(0,4)$.\n- A local maximum at $(0,4)$ (the reflected vertex) and local minima at the corners $(\\pm 2,0)$.\n\nThe outer branches (for $|x|>2$) rise as the original parabola. The range is $y\\ge 0$.",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 8,
+    "topic": "Functions & Polynomials",
+    "question": "On the same axes sketch $y=|2x-6|$ and $y=x$, and hence find all points of intersection.",
+    "solution": "The graph $y=|2x-6|$ is a V-shape with vertex where $2x-6=0$, i.e. $(3,0)$, and $y$-intercept $6$. The line $y=x$ passes through the origin with gradient $1$.\n\nTo find intersections, solve $|2x-6|=x$ (requiring $x\\ge 0$).\n\nCase 1: $2x-6=x \\Rightarrow x=6$, giving point $(6,6)$.\n\nCase 2: $2x-6=-x \\Rightarrow 3x=6 \\Rightarrow x=2$, giving point $(2,2)$.\n\nBoth satisfy $x\\ge 0$. The graphs meet at $(2,2)$ and $(6,6)$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $\\dfrac{x-1}{x+2}>0$.",
+    "solution": "The expression is zero at $x=1$ and undefined at $x=-2$. A quotient is positive when numerator and denominator have the same sign.\n\nBoth positive: $x-1>0$ and $x+2>0 \\Rightarrow x>1$.\n\nBoth negative: $x-1<0$ and $x+2<0 \\Rightarrow x<-2$.\n\nTherefore $x<-2$ or $x>1$.",
+    "marks": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $\\dfrac{x}{x-3}\\le 2$.",
+    "solution": "Bring everything to one side (do not multiply by $x-3$ since its sign is unknown):\n$$\\frac{x}{x-3}-2\\le 0 \\Rightarrow \\frac{x-2(x-3)}{x-3}\\le 0 \\Rightarrow \\frac{6-x}{x-3}\\le 0.$$\nMultiplying numerator and denominator considerations by $-1$ (flip inequality): $\\dfrac{x-6}{x-3}\\ge 0$.\n\nThis is zero at $x=6$ and undefined at $x=3$. The quotient is positive (or zero) when both factors have the same sign: $x<3$ or $x\\ge 6$ (with $x=6$ allowed but $x=3$ excluded).\n\nTherefore $x<3$ or $x\\ge 6$.",
+    "marks": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 11,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $x^3-4x>0$.",
+    "solution": "Factorise: $x^3-4x=x(x^2-4)=x(x-2)(x+2)$.\n\nThe critical points are $x=-2,0,2$. Testing the sign of $x(x-2)(x+2)$ in each interval:\n- $x<-2$: $(-)(-)(-)=-$ negative.\n- $-2<x<0$: $(-)(-)(+)=+$ positive.\n- $0<x<2$: $(+)(-)(+)=-$ negative.\n- $x>2$: $(+)(+)(+)=+$ positive.\n\nTherefore $-2<x<0$ or $x>2$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 12,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $|x-3|\\le |2x|$.",
+    "solution": "Both sides are non-negative, so square both sides:\n$$(x-3)^2\\le (2x)^2 = 4x^2.$$\nExpanding: $x^2-6x+9\\le 4x^2$, so $0\\le 3x^2+6x-9$, i.e. $x^2+2x-3\\ge 0$.\n\nFactorising: $(x+3)(x-1)\\ge 0$, giving $x\\le -3$ or $x\\ge 1$.\n\nTherefore $x\\le -3$ or $x\\ge 1$.",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 13,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $|x^2-4|\\le 3$.",
+    "solution": "The inequality is equivalent to\n$$-3\\le x^2-4\\le 3.$$\nAdding $4$ throughout: $1\\le x^2\\le 7$.\n\nThe condition $x^2\\ge 1$ gives $x\\le -1$ or $x\\ge 1$; the condition $x^2\\le 7$ gives $-\\sqrt{7}\\le x\\le \\sqrt{7}$.\n\nIntersecting these: $-\\sqrt{7}\\le x\\le -1$ or $1\\le x\\le \\sqrt{7}$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 14,
+    "topic": "Functions & Polynomials",
+    "question": "Given $f(x)=x^2-1$, sketch $y=\\dfrac{1}{f(x)}=\\dfrac{1}{x^2-1}$, showing all asymptotes and key points.",
+    "solution": "The zeros of $f(x)$ occur at $x=\\pm 1$; these become vertical asymptotes of $\\dfrac{1}{f(x)}$.\n\nAs $x\\to\\pm\\infty$, $f(x)\\to\\infty$, so $\\dfrac{1}{f(x)}\\to 0^+$: the $x$-axis $y=0$ is a horizontal asymptote.\n\nSign analysis: for $|x|>1$, $f(x)>0$ so the reciprocal is positive and lies just above $y=0$, rising to $+\\infty$ near the asymptotes. For $-1<x<1$, $f(x)<0$ so the reciprocal is negative, diving to $-\\infty$ near $x=\\pm 1$.\n\nKey point: at $x=0$, $f(0)=-1$, so $\\dfrac{1}{f(0)}=-1$, giving the local maximum $(0,-1)$ of the middle branch. Where $f(x)=1$ (at $x=\\pm\\sqrt2$), the reciprocal equals $1$.\n\nThe graph is even (symmetric in the $y$-axis): three branches, the middle one a downward hump with maximum $(0,-1)$, and two outer branches decreasing/increasing toward $y=0$.",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 15,
+    "topic": "Functions & Polynomials",
+    "question": "Given $f(x)=x^2-4$, sketch $y=\\sqrt{f(x)}=\\sqrt{x^2-4}$, stating the domain.",
+    "solution": "We require $f(x)\\ge 0$, i.e. $x^2-4\\ge 0$, giving the domain $x\\le -2$ or $x\\ge 2$.\n\nAt $x=\\pm 2$, $f(x)=0$, so $y=0$: the graph starts at the points $(\\pm 2,0)$.\n\nSince $\\sqrt{x^2-4}=\\sqrt{(x-2)(x+2)}$ and for large $|x|$, $\\sqrt{x^2-4}\\approx |x|$, the two branches approach the lines $y=|x|$ from below as $x\\to\\pm\\infty$.\n\nThe function is even, so the graph is symmetric in the $y$-axis: two increasing branches (one for $x\\ge 2$, its mirror for $x\\le -2$), each starting at height $0$ with a vertical tangent at the endpoint and rising thereafter. The range is $y\\ge 0$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 16,
+    "topic": "Functions & Polynomials",
+    "question": "The line $f(x)=x-2$ is given. Describe and sketch the graph of $y=[f(x)]^2$, comparing it with $y=f(x)$.",
+    "solution": "We have $y=[f(x)]^2=(x-2)^2$, an upward parabola.\n\nKey features:\n- Wherever $f(x)=0$ (at $x=2$) the squared graph touches the $x$-axis, giving a minimum $(2,0)$.\n- $y=[f(x)]^2\\ge 0$ everywhere, so the graph never goes below the $x$-axis.\n- Where $f(x)=\\pm 1$ (i.e. $x=3$ or $x=1$), we get $y=1$; where $f(x)=\\pm 2$ (i.e. $x=4$ or $x=0$), $y=4$, so the $y$-intercept is $4$.\n- For $|f(x)|>1$ the squared value is larger than $|f|$; for $0<|f(x)|<1$ it is smaller.\n\nThus the straight line is transformed into a parabola with vertex at the line's $x$-intercept $(2,0)$, symmetric about $x=2$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 17,
+    "topic": "Functions & Polynomials",
+    "question": "Using addition of ordinates, sketch $y=x+\\dfrac{1}{x}$ and determine the coordinates of any turning points.",
+    "solution": "Write $y=x+\\dfrac1x$ as the sum of the line $y=x$ and the hyperbola $y=\\dfrac1x$.\n\nAs $x\\to\\infty$, $\\dfrac1x\\to 0$, so the curve approaches the line $y=x$ (an oblique asymptote). As $x\\to 0^+$, $\\dfrac1x\\to+\\infty$, so the curve rises to $+\\infty$; the $y$-axis is a vertical asymptote.\n\nThe function is odd, so the graph has point symmetry about the origin.\n\nTurning points: $y'=1-\\dfrac{1}{x^2}=0 \\Rightarrow x^2=1 \\Rightarrow x=\\pm 1$. At $x=1$, $y=2$ (minimum for $x>0$); at $x=-1$, $y=-2$ (maximum for $x<0$).\n\nSo the branch for $x>0$ has minimum $(1,2)$ and the branch for $x<0$ has maximum $(-1,-2)$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 18,
+    "topic": "Functions & Polynomials",
+    "question": "Let $f(x)=x^2$ and $g(x)=x-1$. Find $f(g(x))$ and $g(f(x))$, and solve $f(g(x))=g(f(x))$.",
+    "solution": "$f(g(x))=f(x-1)=(x-1)^2$.\n\n$g(f(x))=g(x^2)=x^2-1$.\n\nSetting them equal: $(x-1)^2=x^2-1$.\n\nExpanding the left side: $x^2-2x+1=x^2-1$, so $-2x+1=-1$, giving $-2x=-2$, i.e. $x=1$.\n\nTherefore $x=1$ is the only solution.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 19,
+    "topic": "Functions & Polynomials",
+    "question": "Let $f(x)=\\sqrt{x-1}$ and $g(x)=x^2$. Find $f(g(x))$ and $g(f(x))$, stating the natural domain of each.",
+    "solution": "$f(g(x))=f(x^2)=\\sqrt{x^2-1}$. This requires $x^2-1\\ge 0$, so the domain is $x\\le -1$ or $x\\ge 1$.\n\n$g(f(x))=g(\\sqrt{x-1})=\\left(\\sqrt{x-1}\\right)^2=x-1$. However $f$ itself requires $x-1\\ge 0$, so although the simplified expression $x-1$ looks defined everywhere, the domain is restricted to $x\\ge 1$.\n\nThus $g(f(x))=x-1$ for $x\\ge 1$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 20,
+    "topic": "Functions & Polynomials",
+    "question": "Given $f(x)=x^2-2x-3$, sketch $y=\\dfrac{1}{f(x)}$, showing asymptotes and the turning point.",
+    "solution": "Factorise $f(x)=(x-3)(x+1)$, with zeros at $x=3$ and $x=-1$; these become vertical asymptotes of $\\dfrac{1}{f(x)}$.\n\nAs $x\\to\\pm\\infty$, $f(x)\\to\\infty$, so $y\\to 0$: the $x$-axis is a horizontal asymptote.\n\nThe vertex of the parabola $f$ is at $x=1$ (midway between roots), where $f(1)=1-2-3=-4$. The reciprocal has a turning point there: $\\dfrac{1}{-4}=-\\dfrac14$, so a local maximum at $\\left(1,-\\dfrac14\\right)$.\n\nSign: for $x<-1$ or $x>3$, $f>0$ so the reciprocal is positive (rising to $+\\infty$ near the asymptotes, tending to $0^+$ far out). For $-1<x<3$, $f<0$ so the reciprocal is negative with the maximum $\\left(1,-\\dfrac14\\right)$. The $y$-intercept: $f(0)=-3$, so $y=-\\dfrac13$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 21,
+    "topic": "Functions & Polynomials",
+    "question": "The parabola $x^2=4ay$ has parametric equations $x=2at,\\ y=at^2$. For $a=2$, find the coordinates of the point where $t=-1$.",
+    "solution": "With $a=2$ and $t=-1$:\n$$x=2at=2(2)(-1)=-4,$$\n$$y=at^2=2(-1)^2=2.$$\n\nTherefore the point is $(-4,2)$.",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 22,
+    "topic": "Functions & Polynomials",
+    "question": "A curve has parametric equations $x=2t$ and $y=t^2-1$. Find its Cartesian equation.",
+    "solution": "From $x=2t$ we have $t=\\dfrac{x}{2}$.\n\nSubstitute into $y=t^2-1$:\n$$y=\\left(\\frac{x}{2}\\right)^2-1=\\frac{x^2}{4}-1.$$\n\nTherefore the Cartesian equation is $y=\\dfrac{x^2}{4}-1$.",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 23,
+    "topic": "Functions & Polynomials",
+    "question": "Points $P(2ap,ap^2)$ and $Q(2aq,aq^2)$ lie on the parabola $x^2=4ay$. Show that the equation of the chord $PQ$ is $y=\\dfrac{1}{2}(p+q)x-apq$.",
+    "solution": "The gradient of $PQ$ is\n$$m=\\frac{ap^2-aq^2}{2ap-2aq}=\\frac{a(p-q)(p+q)}{2a(p-q)}=\\frac{p+q}{2}.$$\n\nUsing point $P(2ap,ap^2)$ in point-gradient form:\n$$y-ap^2=\\frac{p+q}{2}(x-2ap).$$\nExpanding the right side: $\\dfrac{p+q}{2}x-ap(p+q)=\\dfrac{p+q}{2}x-ap^2-apq$.\n\nSo $y=ap^2+\\dfrac{p+q}{2}x-ap^2-apq=\\dfrac{p+q}{2}x-apq$.\n\nTherefore the chord $PQ$ is $y=\\dfrac{1}{2}(p+q)x-apq$, as required.",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 24,
+    "topic": "Functions & Polynomials",
+    "question": "Find the equation of the tangent to the parabola $x^2=4ay$ at the point $P(2ap,ap^2)$.",
+    "solution": "From $x^2=4ay$ we have $y=\\dfrac{x^2}{4a}$, so $\\dfrac{dy}{dx}=\\dfrac{x}{2a}$.\n\nAt $P$, $x=2ap$, so the gradient is $\\dfrac{2ap}{2a}=p$.\n\nEquation of the tangent through $P(2ap,ap^2)$:\n$$y-ap^2=p(x-2ap) \\Rightarrow y=px-2ap^2+ap^2=px-ap^2.$$\n\nTherefore the tangent at $P$ is $y=px-ap^2$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 25,
+    "topic": "Functions & Polynomials",
+    "question": "Find the equation of the normal to $x^2=4ay$ at the point $P(2ap,ap^2)$.",
+    "solution": "The tangent at $P$ has gradient $p$ (since $\\dfrac{dy}{dx}=\\dfrac{x}{2a}=p$ at $x=2ap$). Hence the normal has gradient $-\\dfrac{1}{p}$ (for $p\\ne 0$).\n\nEquation through $P(2ap,ap^2)$:\n$$y-ap^2=-\\frac{1}{p}(x-2ap).$$\nMultiplying by $p$: $py-ap^3=-(x-2ap)=-x+2ap$.\n\nRearranging: $x+py=2ap+ap^3$.\n\nTherefore the normal is $x+py=2ap+ap^3$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 26,
+    "topic": "Functions & Polynomials",
+    "question": "The chord joining $P(2ap,ap^2)$ and $Q(2aq,aq^2)$ on $x^2=4ay$ passes through the focus $S(0,a)$. Show that $pq=-1$.",
+    "solution": "From the chord equation (derived from the two points),\n$$y=\\frac{p+q}{2}x-apq.$$\n\nSince the focal chord passes through $S(0,a)$, substitute $x=0,\\ y=a$:\n$$a=\\frac{p+q}{2}(0)-apq=-apq.$$\n\nDividing both sides by $a$ (with $a\\ne 0$): $1=-pq$, so $pq=-1$, as required.",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 27,
+    "topic": "Functions & Polynomials",
+    "question": "The tangents to $x^2=4ay$ at $P(2ap,ap^2)$ and $Q(2aq,aq^2)$ meet at the point $T$. Find the coordinates of $T$.",
+    "solution": "The tangent at $P$ is $y=px-ap^2$ and the tangent at $Q$ is $y=qx-aq^2$.\n\nEquating: $px-ap^2=qx-aq^2$, so $(p-q)x=a(p^2-q^2)=a(p-q)(p+q)$.\n\nSince $p\\ne q$, divide by $(p-q)$: $x=a(p+q)$.\n\nSubstitute into the first tangent: $y=p\\cdot a(p+q)-ap^2=ap^2+apq-ap^2=apq$.\n\nTherefore $T=\\big(a(p+q),\\,apq\\big)$.",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 28,
+    "topic": "Functions & Polynomials",
+    "question": "A curve is given parametrically by $x=t+\\dfrac{1}{t}$ and $y=t-\\dfrac{1}{t}$ (for $t\\ne 0$). Show that its Cartesian equation is $x^2-y^2=4$.",
+    "solution": "Compute $x^2$ and $y^2$:\n$$x^2=\\left(t+\\frac1t\\right)^2=t^2+2+\\frac{1}{t^2},$$\n$$y^2=\\left(t-\\frac1t\\right)^2=t^2-2+\\frac{1}{t^2}.$$\n\nSubtracting:\n$$x^2-y^2=\\left(t^2+2+\\frac{1}{t^2}\\right)-\\left(t^2-2+\\frac{1}{t^2}\\right)=4.$$\n\nTherefore $x^2-y^2=4$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 29,
+    "topic": "Functions & Polynomials",
+    "question": "$P(2ap,ap^2)$ and $Q(2aq,aq^2)$ are the endpoints of a focal chord of $x^2=4ay$ (so $pq=-1$). Show that the locus of the midpoint $M$ of $PQ$ is $y=\\dfrac{x^2}{2a}+a$.",
+    "solution": "The midpoint $M$ has coordinates\n$$x=\\frac{2ap+2aq}{2}=a(p+q),\\qquad y=\\frac{ap^2+aq^2}{2}=\\frac{a(p^2+q^2)}{2}.$$\n\nLet $s=p+q$. Then $p^2+q^2=s^2-2pq=s^2-2(-1)=s^2+2$ (using $pq=-1$).\n\nSo $x=as \\Rightarrow s=\\dfrac{x}{a}$, and\n$$y=\\frac{a(s^2+2)}{2}=\\frac{a}{2}\\left(\\frac{x^2}{a^2}+2\\right)=\\frac{x^2}{2a}+a.$$\n\nTherefore the locus of $M$ is $y=\\dfrac{x^2}{2a}+a$.",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 30,
+    "topic": "Functions & Polynomials",
+    "question": "A curve has parametric equations $x=\\dfrac{2}{t}$ and $y=t^2$ (for $t\\ne 0$). Find its Cartesian equation and state any restrictions.",
+    "solution": "From $x=\\dfrac{2}{t}$ we get $t=\\dfrac{2}{x}$ (so $x\\ne 0$).\n\nSubstitute into $y=t^2$:\n$$y=\\left(\\frac{2}{x}\\right)^2=\\frac{4}{x^2}.$$\n\nSince $y=t^2>0$ for all $t\\ne 0$, the curve satisfies $y>0$.\n\nTherefore the Cartesian equation is $y=\\dfrac{4}{x^2}$, with $x\\ne 0$ (and $y>0$).",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 31,
+    "topic": "Functions & Polynomials",
+    "question": "Find the remainder when $P(x)=x^3-2x^2+3x-5$ is divided by $(x-2)$.",
+    "solution": "By the Remainder Theorem, the remainder is $P(2)$.\n$$P(2)=2^3-2(2)^2+3(2)-5=8-8+6-5=1.$$\n\nTherefore the remainder is $1$.",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 32,
+    "topic": "Functions & Polynomials",
+    "question": "Show that $(x-1)$ is a factor of $P(x)=x^3-6x^2+11x-6$ and hence factorise $P(x)$ completely.",
+    "solution": "By the Factor Theorem, $(x-1)$ is a factor if $P(1)=0$.\n$$P(1)=1-6+11-6=0. \\checkmark$$\n\nDividing $P(x)$ by $(x-1)$ gives the quadratic factor $x^2-5x+6$:\n$$x^3-6x^2+11x-6=(x-1)(x^2-5x+6).$$\n\nFactorising the quadratic: $x^2-5x+6=(x-2)(x-3)$.\n\nTherefore $P(x)=(x-1)(x-2)(x-3)$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 33,
+    "topic": "Functions & Polynomials",
+    "question": "Divide $P(x)=2x^3+3x^2-x+5$ by $(x+2)$, stating the quotient and remainder.",
+    "solution": "Perform polynomial division.\n\n$2x^3\\div x=2x^2$; $2x^2(x+2)=2x^3+4x^2$; subtract to get $-x^2-x+5$.\n\n$-x^2\\div x=-x$; $-x(x+2)=-x^2-2x$; subtract to get $x+5$.\n\n$x\\div x=1$; $1(x+2)=x+2$; subtract to get remainder $3$.\n\nSo the quotient is $2x^2-x+1$ and the remainder is $3$.\n\nCheck (Remainder Theorem): $P(-2)=2(-8)+3(4)-(-2)+5=-16+12+2+5=3.\\checkmark$\n\nThus $2x^3+3x^2-x+5=(x+2)(2x^2-x+1)+3$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 34,
+    "topic": "Functions & Polynomials",
+    "question": "The polynomial $P(x)=x^3+ax^2+bx+2$ leaves a remainder of $4$ when divided by $(x-1)$ and a remainder of $-8$ when divided by $(x+2)$. Find $a$ and $b$.",
+    "solution": "By the Remainder Theorem:\n$$P(1)=1+a+b+2=a+b+3=4 \\Rightarrow a+b=1.$$\n$$P(-2)=-8+4a-2b+2=4a-2b-6=-8 \\Rightarrow 4a-2b=-2 \\Rightarrow 2a-b=-1.$$\n\nAdding $a+b=1$ and $2a-b=-1$: $3a=0$, so $a=0$.\n\nThen $b=1-a=1$.\n\nTherefore $a=0$ and $b=1$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 35,
+    "topic": "Functions & Polynomials",
+    "question": "The quadratic $2x^2-7x+3=0$ has roots $\\alpha$ and $\\beta$. Find $\\alpha+\\beta$ and $\\alpha\\beta$.",
+    "solution": "For $ax^2+bx+c=0$, the sum of roots is $-\\dfrac{b}{a}$ and the product is $\\dfrac{c}{a}$.\n\nHere $a=2,\\ b=-7,\\ c=3$, so:\n$$\\alpha+\\beta=-\\frac{-7}{2}=\\frac{7}{2},\\qquad \\alpha\\beta=\\frac{3}{2}.$$",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 36,
+    "topic": "Functions & Polynomials",
+    "question": "The cubic $x^3-4x^2+5x-2=0$ has roots $\\alpha,\\beta,\\gamma$. Write down $\\alpha+\\beta+\\gamma$, $\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha$ and $\\alpha\\beta\\gamma$.",
+    "solution": "For $x^3+px^2+qx+r=0$ (monic cubic): the sum of roots is $-p$, the sum of pairwise products is $q$, and the product of roots is $-r$.\n\nHere $p=-4,\\ q=5,\\ r=-2$, so:\n$$\\alpha+\\beta+\\gamma=4,\\qquad \\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=5,\\qquad \\alpha\\beta\\gamma=2.$$",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 37,
+    "topic": "Functions & Polynomials",
+    "question": "The equation $x^3-2x^2-x+2=0$ has roots $\\alpha,\\beta,\\gamma$. Find $\\alpha^2+\\beta^2+\\gamma^2$.",
+    "solution": "From the coefficients: $\\alpha+\\beta+\\gamma=2$ and $\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=-1$.\n\nUsing the identity\n$$\\alpha^2+\\beta^2+\\gamma^2=(\\alpha+\\beta+\\gamma)^2-2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha),$$\nwe get\n$$\\alpha^2+\\beta^2+\\gamma^2=(2)^2-2(-1)=4+2=6.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 38,
+    "topic": "Functions & Polynomials",
+    "question": "The quadratic $x^2-5x+6=0$ has roots $\\alpha$ and $\\beta$. Find the quadratic equation (with integer coefficients) whose roots are $\\alpha+1$ and $\\beta+1$.",
+    "solution": "From the original equation: $\\alpha+\\beta=5$ and $\\alpha\\beta=6$.\n\nNew sum of roots:\n$$(\\alpha+1)+(\\beta+1)=(\\alpha+\\beta)+2=5+2=7.$$\n\nNew product of roots:\n$$(\\alpha+1)(\\beta+1)=\\alpha\\beta+(\\alpha+\\beta)+1=6+5+1=12.$$\n\nTherefore the required equation is $x^2-7x+12=0$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 39,
+    "topic": "Functions & Polynomials",
+    "question": "The cubic $x^3-2x^2+3x-4=0$ has roots $\\alpha,\\beta,\\gamma$. Find the monic cubic equation whose roots are $2\\alpha,\\ 2\\beta,\\ 2\\gamma$.",
+    "solution": "If $x$ is a root of the original equation and we want a new equation with roots $X=2x$, substitute $x=\\dfrac{X}{2}$ into the original:\n$$\\left(\\frac{X}{2}\\right)^3-2\\left(\\frac{X}{2}\\right)^2+3\\left(\\frac{X}{2}\\right)-4=0.$$\nThat is $\\dfrac{X^3}{8}-\\dfrac{X^2}{2}+\\dfrac{3X}{2}-4=0$.\n\nMultiplying through by $8$:\n$$X^3-4X^2+12X-32=0.$$\n\nTherefore the required equation is $x^3-4x^2+12x-32=0$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 40,
+    "topic": "Functions & Polynomials",
+    "question": "The quartic $x^4-2x^3+3x^2-4x+5=0$ has roots $\\alpha,\\beta,\\gamma,\\delta$. Find (i) $\\alpha+\\beta+\\gamma+\\delta$, (ii) $\\alpha\\beta\\gamma\\delta$, and (iii) $\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}+\\dfrac{1}{\\gamma}+\\dfrac{1}{\\delta}$.",
+    "solution": "For $x^4+bx^3+cx^2+dx+e=0$ the elementary symmetric functions are $\\sum\\alpha=-b$, $\\sum\\alpha\\beta=c$, $\\sum\\alpha\\beta\\gamma=-d$, $\\alpha\\beta\\gamma\\delta=e$.\n\nHere $b=-2,\\ c=3,\\ d=-4,\\ e=5$.\n\n(i) $\\alpha+\\beta+\\gamma+\\delta=-(-2)=2$.\n\n(ii) $\\alpha\\beta\\gamma\\delta=5$.\n\n(iii) The sum of reciprocals is\n$$\\frac{1}{\\alpha}+\\frac{1}{\\beta}+\\frac{1}{\\gamma}+\\frac{1}{\\delta}=\\frac{\\sum\\alpha\\beta\\gamma}{\\alpha\\beta\\gamma\\delta}=\\frac{-d}{e}=\\frac{-(-4)}{5}=\\frac{4}{5}.$$",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 41,
+    "topic": "Functions & Polynomials",
+    "question": "The roots of $x^3-9x^2+23x-15=0$ are in arithmetic progression. Find the roots.",
+    "solution": "Let the roots be $a-d,\\ a,\\ a+d$.\n\nSum of roots: $(a-d)+a+(a+d)=3a=9$, so $a=3$. Hence $3$ is a root.\n\nProduct of roots: $(a-d)\\,a\\,(a+d)=a(a^2-d^2)=15$. With $a=3$: $3(9-d^2)=15$, so $9-d^2=5$, giving $d^2=4$, i.e. $d=\\pm 2$.\n\nTaking $d=2$, the roots are $1,\\ 3,\\ 5$.\n\nCheck sum of pairwise products: $1\\cdot3+3\\cdot5+5\\cdot1=3+15+5=23.\\checkmark$\n\nTherefore the roots are $1,\\ 3,\\ 5$.",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 42,
+    "topic": "Functions & Polynomials",
+    "question": "Show that $P(x)=x^3-3x+2$ has a repeated root, and hence factorise $P(x)$ completely.",
+    "solution": "A repeated root $r$ satisfies both $P(r)=0$ and $P'(r)=0$.\n\n$P'(x)=3x^2-3=3(x^2-1)$, which is zero at $x=\\pm 1$.\n\nTest in $P$: $P(1)=1-3+2=0$, so $x=1$ is a common zero of $P$ and $P'$ — hence a repeated root. ($P(-1)=-1+3+2=4\\ne 0$.)\n\nSince $x=1$ is a double root, $(x-1)^2$ is a factor. Dividing, or matching the product of roots ($=-2$ with roots $1,1,k$ giving $k=-2$):\n$$P(x)=(x-1)^2(x+2).$$\n\nTherefore the repeated root is $x=1$ and $P(x)=(x-1)^2(x+2)$.",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 43,
+    "topic": "Functions & Polynomials",
+    "question": "Find the remainder when $P(x)=x^4-3x^2+2x-1$ is divided by $(x-1)(x+2)$.",
+    "solution": "Dividing by a quadratic gives a remainder of degree at most $1$; write it as $R(x)=ax+b$. Then\n$$P(x)=(x-1)(x+2)Q(x)+ax+b.$$\n\nSubstitute the zeros of the divisor.\n\n$x=1$: $P(1)=1-3+2-1=-1$, so $a+b=-1$.\n\n$x=-2$: $P(-2)=16-12-4-1=-1$, so $-2a+b=-1$.\n\nSubtracting the second from the first: $(a+b)-(-2a+b)=3a=(-1)-(-1)=0$, so $a=0$, and then $b=-1$.\n\nTherefore the remainder is $-1$.",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 44,
+    "topic": "Functions & Polynomials",
+    "question": "Find all values of $k$ for which $P(x)=x^3-3x^2+k$ has a repeated root.",
+    "solution": "A repeated root $r$ satisfies $P(r)=0$ and $P'(r)=0$.\n\n$P'(x)=3x^2-6x=3x(x-2)$, so $x=0$ or $x=2$.\n\nAt $x=0$: $P(0)=k$, so $P(0)=0$ requires $k=0$.\n\nAt $x=2$: $P(2)=8-12+k=k-4$, so $P(2)=0$ requires $k=4$.\n\nTherefore the repeated root occurs when $k=0$ or $k=4$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 45,
+    "topic": "Functions & Polynomials",
+    "question": "One root of $x^2-kx+18=0$ is twice the other. Find all possible values of $k$.",
+    "solution": "Let the roots be $\\alpha$ and $2\\alpha$.\n\nProduct of roots: $\\alpha\\cdot 2\\alpha=2\\alpha^2=18$, so $\\alpha^2=9$, giving $\\alpha=\\pm 3$.\n\nSum of roots: $\\alpha+2\\alpha=3\\alpha=k$.\n\nIf $\\alpha=3$, then $k=9$; if $\\alpha=-3$, then $k=-9$.\n\nTherefore $k=9$ or $k=-9$.",
+    "marks": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 46,
+    "topic": "Functions & Polynomials",
+    "question": "Solve $x^2+2x+5=0$ over the complex numbers and verify the sum and product of the roots against the coefficients.",
+    "solution": "Using the quadratic formula:\n$$x=\\frac{-2\\pm\\sqrt{2^2-4(1)(5)}}{2}=\\frac{-2\\pm\\sqrt{-16}}{2}=\\frac{-2\\pm 4i}{2}=-1\\pm 2i.$$\n\nSo the roots are $-1+2i$ and $-1-2i$.\n\nCheck sum: $(-1+2i)+(-1-2i)=-2=-\\dfrac{b}{a}.\\checkmark$\n\nCheck product: $(-1+2i)(-1-2i)=(-1)^2-(2i)^2=1-(-4)=5=\\dfrac{c}{a}.\\checkmark$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 47,
+    "topic": "Functions & Polynomials",
+    "question": "The equation $2x^3-3x^2+4x-5=0$ has roots $\\alpha,\\beta,\\gamma$. Find $\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}+\\dfrac{1}{\\gamma}$.",
+    "solution": "From the coefficients (dividing conceptually by the leading $2$):\n$$\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=\\frac{4}{2}=2,\\qquad \\alpha\\beta\\gamma=\\frac{5}{2}.$$\n\nThen\n$$\\frac{1}{\\alpha}+\\frac{1}{\\beta}+\\frac{1}{\\gamma}=\\frac{\\beta\\gamma+\\gamma\\alpha+\\alpha\\beta}{\\alpha\\beta\\gamma}=\\frac{2}{\\tfrac{5}{2}}=\\frac{4}{5}.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 48,
+    "topic": "Functions & Polynomials",
+    "question": "The cubic $x^3+2x^2-5x-6=0$ has roots $\\alpha,\\beta,\\gamma$. Find the value of $(1+\\alpha)(1+\\beta)(1+\\gamma)$.",
+    "solution": "Expand the product:\n$$(1+\\alpha)(1+\\beta)(1+\\gamma)=1+(\\alpha+\\beta+\\gamma)+(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)+\\alpha\\beta\\gamma.$$\n\nFrom the coefficients: $\\alpha+\\beta+\\gamma=-2$, $\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=-5$, $\\alpha\\beta\\gamma=6$.\n\nSo the value is\n$$1+(-2)+(-5)+6=0.$$\n\n(This equals $-P(-1)$, and indeed $P(-1)=-1+2+5-6=0$, confirming the result.)",
+    "marks": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": 49,
+    "topic": "Functions & Polynomials",
+    "question": "Given that $x=3$ is a root of $x^3-4x^2+x+6=0$, find the remaining roots.",
+    "solution": "Since $x=3$ is a root, $(x-3)$ is a factor. Check: $P(3)=27-36+3+6=0.\\checkmark$\n\nDividing $x^3-4x^2+x+6$ by $(x-3)$ gives the quadratic factor $x^2-x-2$:\n$$x^3-4x^2+x+6=(x-3)(x^2-x-2).$$\n\nFactorise the quadratic: $x^2-x-2=(x-2)(x+1)$.\n\nTherefore the roots are $x=3,\\ x=2,\\ x=-1$; the remaining roots are $2$ and $-1$.",
+    "marks": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": 50,
+    "topic": "Functions & Polynomials",
+    "question": "If $\\alpha$ and $\\beta$ are the roots of $x^2-6x+4=0$, find the quadratic equation with integer coefficients whose roots are $\\dfrac{1}{\\alpha}$ and $\\dfrac{1}{\\beta}$.",
+    "solution": "From the original equation: $\\alpha+\\beta=6$ and $\\alpha\\beta=4$.\n\nSum of new roots:\n$$\\frac{1}{\\alpha}+\\frac{1}{\\beta}=\\frac{\\alpha+\\beta}{\\alpha\\beta}=\\frac{6}{4}=\\frac{3}{2}.$$\n\nProduct of new roots:\n$$\\frac{1}{\\alpha}\\cdot\\frac{1}{\\beta}=\\frac{1}{\\alpha\\beta}=\\frac{1}{4}.$$\n\nSo the equation is $x^2-\\dfrac{3}{2}x+\\dfrac{1}{4}=0$. Multiplying by $4$ to clear fractions:\n$$4x^2-6x+1=0.$$",
+    "marks": 3,
+    "difficulty": "medium"
+  }
+]
