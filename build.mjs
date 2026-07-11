@@ -106,6 +106,7 @@ const index = `<header class="site"><div class="hero">
 <h1>3U Maths</h1>
 <p>NSW HSC <strong>Mathematics Extension 1</strong> &mdash; ${total} original, exam-level practice questions with full worked solutions.</p>
 <p style="font-size:14px">By Ghalib Ahmad &middot; original exam-style questions across every Extension 1 topic.</p>
+<p style="font-size:14px">Also available: <a href="https://ghaliba3.github.io/4Umaths/">4U Maths &mdash; Mathematics Extension 2 &rarr;</a></p>
 </div></header>
 <div class="wrap"><div class="grid">${cards}</div>
 <p class="note">These are <strong>original</strong> practice questions written in the style and at the difficulty of the HSC Mathematics Extension 1 examination. They are not reproductions of NESA past papers. Tap a topic, then &ldquo;Show solution&rdquo; under any question.</p></div>`;

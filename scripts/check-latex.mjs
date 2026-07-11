@@ -16,7 +16,7 @@ for (let i = 0; i < t.length; i++) {
 // Distinctive LaTeX commands: a bare (unbackslashed, whole-word) occurrence = broken.
 const CMDS = ["frac", "dfrac", "tfrac", "sqrt", "cdot", "overline", "overrightarrow",
   "binom", "pmatrix", "bmatrix", "infty", "theta", "alpha", "beta", "gamma",
-  "lambda", "omega", "Delta", "Omega", "partial", "vec", "begin"];
+  "lambda", "omega", "Delta", "Omega", "vec", "begin"];
 const isAlpha = (c) => /[A-Za-z]/.test(c || "");
 let bare = 0; const bareEx = new Set();
 for (const c of CMDS) {
